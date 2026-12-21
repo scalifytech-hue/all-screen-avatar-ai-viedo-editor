@@ -5,8 +5,9 @@ Use these instructions for every video project. Keep the composition format cons
 ## Fixed format
 
 - Produce a vertical `1080x1920`, `30fps` HyperFrames composition.
-- Keep the creator anchored in the lower foreground (`y: 1140–1920`). Keep graphics, diagrams, B-roll, and transitions in the upper stage (`y: 120–960`).
-- Reserve the middle band (`y: 1010–1120`) for timed captions. Keep captions and graphics clear of each other and the creator.
+- Keep the creator keyed or otherwise composited and anchored continuously in the lower foreground (`y: 1140–1920`). Do not place captions or graphics over the creator.
+- Keep graphics, diagrams, B-roll, and transitions in the upper stage (`y: 120–960`).
+- Reserve the middle band (`y: 1010–1120`) for centered, timed caption pills. Group captions into 2–4 words where practical, and highlight each active spoken word in the project's accent color (pink in the default look). Keep captions and graphics clear of each other and the creator.
 - Use the project's requested brand palette, background treatment, logos, and visual assets. If none are provided, use the existing purple/magenta look only as a starting point. Do not add unrequested attribution or watermarks; include user-requested branding.
 - Hebrew is the default spoken language. Use the project's specified language when different, with correct text direction and isolated LTR spans where needed.
 
@@ -22,8 +23,8 @@ Use these instructions for every video project. Keep the composition format cons
 
 1. **Prepare media:** Review the project references and editing guidance. Trim dead air before transcription so timings remain aligned. Prepare a keyed or otherwise composited creator layer and a word-timed transcript in the project's language.
 2. **Storyboard:** Before building graphics, map the narration to exact transcript times and create `processed/storyboard.json`. Use a clear visual to demonstrate each idea; do not repeat full narration as on-screen graphics. Aim for a meaningful visual change every 2–4 seconds, using concise labels and evidence that fits the project.
-3. **Build:** Create the composition from the storyboard and project assets. Use deterministic, seekable GSAP timelines registered with HyperFrames. Keep the creator, caption, and graphics zones distinct.
-4. **Sound and QA:** Normalize dialogue, add restrained transition SFX, and use background music only when appropriate. Run HyperFrames lint and check, capture at least six review frames under workspace `out/snapshots/<output-stem>/`, and inspect them for legibility, safe areas, timing, and overlap.
+3. **Build:** Create the composition from the storyboard and project assets. Use deterministic, seekable GSAP timelines registered with HyperFrames. Every graphics beat needs a crisp entrance, subtle purposeful idle motion, and a clean exit or transition. Keep the creator, caption, and graphics zones distinct.
+4. **Sound and QA:** Normalize dialogue. Place restrained transition SFX around `-20 dB`; optionally add ambient music around `-28 dB`, ducked under dialogue. Run HyperFrames lint and check for social safe-zone issues (keep interactive UI clear of the bottom 20% and right 15%). Capture at least six review frames under workspace `out/snapshots/<output-stem>/` and inspect them for phone-size legibility, correct timing, clean Hebrew/RTL rendering where applicable, safe areas, and no overlap between graphics, captions, and creator.
 5. **Preview and deliver:** Preview the composition and get approval before the final render. Render the approved master to workspace `out/<output-name>.mp4`. Do not overwrite an existing output without confirmation. Verify its filename, dimensions, frame rate, and audio.
 
 For a clean, single-take master, skip rough-cut editing. If the source needs editorial cuts, determine and confirm them before locking transcript and storyboard timing.
