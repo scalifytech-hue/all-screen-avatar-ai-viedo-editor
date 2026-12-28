@@ -1,0 +1,1557 @@
+{
+  "version": 1,
+  "historyId": "14ea51fd-3054-4dcd-96a6-ea1fe94f3acf",
+  "currentRevision": "d92e73b5-d062-47a2-8287-b0b52f391681",
+  "pendingChanges": false,
+  "files": {
+    "assets/fonts/Heebo.ttf": {
+      "hash": "18f930b583fa8fe6b40b2f8263b7ac6afbac07adc91a12467874e7467d3ace30",
+      "content": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\18\\18f930b583fa8fe6b40b2f8263b7ac6afbac07adc91a12467874e7467d3ace30"
+    },
+    "assets/gsap.min.js": {
+      "hash": "92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb",
+      "content": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\92\\92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb"
+    },
+    "assets/pricing-focus.png": {
+      "hash": "366f3bdf3033050a82be18f3e2994b72534534e67622bdfea8e4486801405d5e",
+      "content": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\36\\366f3bdf3033050a82be18f3e2994b72534534e67622bdfea8e4486801405d5e"
+    },
+    "assets/repo-proof.png": {
+      "hash": "71a9a702d637d81520fb38f0bb1acb285ee5e2fd507f8ec3e7d5f3fdfbaf2274",
+      "content": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\71\\71a9a702d637d81520fb38f0bb1acb285ee5e2fd507f8ec3e7d5f3fdfbaf2274"
+    },
+    "hyperframes.json": {
+      "hash": "6cfb2558063302c3072a5050e3da0cf0f353267654ee1dc450d4956852a626cd",
+      "content": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\6c\\6cfb2558063302c3072a5050e3da0cf0f353267654ee1dc450d4956852a626cd"
+    },
+    "index.html": {
+      "hash": "433c73799a0eca5ab32555d2cd7da5e23915e5e88fa18f0c73241599df2bf714",
+      "content": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\43\\433c73799a0eca5ab32555d2cd7da5e23915e5e88fa18f0c73241599df2bf714"
+    },
+    "meta.json": {
+      "hash": "08032b2e361bdb4826110c11b2e124f475f80c11898ec2714906d35918359884",
+      "content": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\08\\08032b2e361bdb4826110c11b2e124f475f80c11898ec2714906d35918359884"
+    },
+    "out/lint.log": {
+      "hash": "0098a49a938dd89dd22d7f0d86edc2944c62df328aadfce2ae0f8f2b8c32dfc9",
+      "content": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\00\\0098a49a938dd89dd22d7f0d86edc2944c62df328aadfce2ae0f8f2b8c32dfc9"
+    },
+    "processed/reference-comparison.jpg": {
+      "hash": "ded766865952d464fe9f91e9c9d8322c632ceb3b37cbb8e2d5bdd7c0f5d17193",
+      "content": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\de\\ded766865952d464fe9f91e9c9d8322c632ceb3b37cbb8e2d5bdd7c0f5d17193"
+    },
+    "processed/reference-continuity.jpg": {
+      "hash": "521815f699333a8e4415b95b22d52f18c436250fbb0e1f28c809422cdbfa5aa9",
+      "content": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\52\\521815f699333a8e4415b95b22d52f18c436250fbb0e1f28c809422cdbfa5aa9"
+    },
+    "processed/storyboard.json": {
+      "hash": "4f445e5443b5d7ede175c20883cfc8600970ead1ce602c523713b6c5ea1703e2",
+      "content": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\4f\\4f445e5443b5d7ede175c20883cfc8600970ead1ce602c523713b6c5ea1703e2"
+    },
+    "processed/transcript.json": {
+      "hash": "47affe263c8316ede2e7a4a01a5895c28ab25d96bb2308d2a364bd0b116482f5",
+      "content": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\47\\47affe263c8316ede2e7a4a01a5895c28ab25d96bb2308d2a364bd0b116482f5"
+    },
+    "src/build.py": {
+      "hash": "382f35505d69cf3f068565dbd9f0481f952447a21431fe496c7b5f40ce1917dd",
+      "content": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\38\\382f35505d69cf3f068565dbd9f0481f952447a21431fe496c7b5f40ce1917dd"
+    },
+    "src/design.css": {
+      "hash": "38855698edf4722c5a160e2cde37a19d3c918fdf3ed4f10788848260bb6b7f6c",
+      "content": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\38\\38855698edf4722c5a160e2cde37a19d3c918fdf3ed4f10788848260bb6b7f6c"
+    },
+    "src/motion.js": {
+      "hash": "10072431a4ee8895ac2d020a74fe12597bd77d1872d29f3b8a6b597c8f0f0961",
+      "content": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\10\\10072431a4ee8895ac2d020a74fe12597bd77d1872d29f3b8a6b597c8f0f0961"
+    },
+    "assets/sfx/cues.wav": {
+      "hash": "b5c867a1cbe5b30480489bd5fe14d8ab0cca6fd07dfb13b2a5977c2bcca60dff",
+      "content": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\b5\\b5c867a1cbe5b30480489bd5fe14d8ab0cca6fd07dfb13b2a5977c2bcca60dff"
+    },
+    "processed/avatar_keyed.webm": {
+      "hash": "a733967789d671fa53da990247393c0c5e118b0498551400be1836ce03abadfb",
+      "content": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\a7\\a733967789d671fa53da990247393c0c5e118b0498551400be1836ce03abadfb"
+    },
+    "processed/dialogue.wav": {
+      "hash": "b099b77486b852214838bb0470f490679f2f8d23cf11bab9689bf146091c257f",
+      "content": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\b0\\b099b77486b852214838bb0470f490679f2f8d23cf11bab9689bf146091c257f"
+    },
+    "processed/reference-verdict.jpg": {
+      "hash": "30cdb29cd585b7219e7356d38371c7a9a370a1470fcb058da4a01e95378f5aee",
+      "content": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\30\\30cdb29cd585b7219e7356d38371c7a9a370a1470fcb058da4a01e95378f5aee"
+    },
+    "out/check.json": {
+      "hash": "cde72418471a0eb038a664ee6244986d66b4f3340526d323363b6a1f198fad31",
+      "content": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\cd\\cde72418471a0eb038a664ee6244986d66b4f3340526d323363b6a1f198fad31"
+    },
+    "out/check.log": {
+      "hash": "a581ae45f412120837b6de0863062b636e04b1792ec1efc582601890c02d08ef",
+      "content": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\a5\\a581ae45f412120837b6de0863062b636e04b1792ec1efc582601890c02d08ef"
+    },
+    "processed/capture-benchmark.mjs": {
+      "hash": "3dd461296bfcac0f3d68293b8f2add489506082e118ae82b8ebdb0659165a94b",
+      "content": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\3d\\3dd461296bfcac0f3d68293b8f2add489506082e118ae82b8ebdb0659165a94b"
+    },
+    "out/snapshots/frame-00-at-0.7s.png": {
+      "hash": "db2bcd8c81ab5e164dcddc3bb384d5adfe28a0abd60bab11050abdc182ec9b47",
+      "content": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\db\\db2bcd8c81ab5e164dcddc3bb384d5adfe28a0abd60bab11050abdc182ec9b47"
+    },
+    "out/snapshots/frame-01-at-7.9s.png": {
+      "hash": "88310b91b46b68e44d294e4003e888b8c6eab637860d525f5b5fad07fa438ee1",
+      "content": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\88\\88310b91b46b68e44d294e4003e888b8c6eab637860d525f5b5fad07fa438ee1"
+    },
+    "out/snapshots/frame-02-at-10.1s.png": {
+      "hash": "1ad9a93626c53e0f6c1c2182abceb74bd2873c11b69d38a8b2439153bc415bd1",
+      "content": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\1a\\1ad9a93626c53e0f6c1c2182abceb74bd2873c11b69d38a8b2439153bc415bd1"
+    },
+    "out/snapshots/frame-03-at-18.95s.png": {
+      "hash": "f0c9621762e4e23adde26f529b03a25ba710ef7831bd53be416680f9739ba28a",
+      "content": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\f0\\f0c9621762e4e23adde26f529b03a25ba710ef7831bd53be416680f9739ba28a"
+    },
+    "out/snapshots/frame-04-at-21.95s.png": {
+      "hash": "1671cbfb755b7848cccde3a5b9eb7872eef1781c353c527d3a34c0683df6b5f3",
+      "content": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\16\\1671cbfb755b7848cccde3a5b9eb7872eef1781c353c527d3a34c0683df6b5f3"
+    },
+    "out/snapshots/frame-05-at-23.5s.png": {
+      "hash": "08453d3d463df7f263af47c60ee1d81e4fd08183c04b8763ededf5b8c4ccff65",
+      "content": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\08\\08453d3d463df7f263af47c60ee1d81e4fd08183c04b8763ededf5b8c4ccff65"
+    },
+    "out/snapshots/frame-06-at-25.95s.png": {
+      "hash": "9bac309bc1353c7d1b3af29582c1301f6d0a14bdc8dca8d82139d94ce8ecbaf1",
+      "content": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\9b\\9bac309bc1353c7d1b3af29582c1301f6d0a14bdc8dca8d82139d94ce8ecbaf1"
+    },
+    "out/snapshots/frame-07-at-29.9s.png": {
+      "hash": "a5968dbdb835e2bda98f61b488754ee7f3f3ad802db67ab50d33420d54f54311",
+      "content": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\a5\\a5968dbdb835e2bda98f61b488754ee7f3f3ad802db67ab50d33420d54f54311"
+    },
+    "processed/working-sheet.jpg": {
+      "hash": "18b0cdd321bb550d9afed2c1c79e3be07444d66a37d2e561e08eac6108f12207",
+      "content": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\18\\18b0cdd321bb550d9afed2c1c79e3be07444d66a37d2e561e08eac6108f12207"
+    },
+    "assets/benchmark-proof.png": {
+      "hash": "e210683dd6a4ef64008c88602b94d4e85f1004bf8c5051f22c7056a40038740c",
+      "content": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\e2\\e210683dd6a4ef64008c88602b94d4e85f1004bf8c5051f22c7056a40038740c"
+    },
+    "out/snapshots/frame-08-at-34.5s.png": {
+      "hash": "ff147bcbdae902d0ad9eef3ce78defccc6a36bd8313f1ae3d2caba4032c09bdc",
+      "content": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\ff\\ff147bcbdae902d0ad9eef3ce78defccc6a36bd8313f1ae3d2caba4032c09bdc"
+    },
+    "out/snapshots/frame-09-at-36.5s.png": {
+      "hash": "366ba863064a4a19921860287b48828b549f53dfe6bbf713fbbd9658d3006176",
+      "content": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\36\\366ba863064a4a19921860287b48828b549f53dfe6bbf713fbbd9658d3006176"
+    },
+    "out/snapshots/frame-10-at-43s.png": {
+      "hash": "c48e9bb1cfce7108a08b84429a53f53e2ec95a7b5b172244b59a7aeb6646d2fe",
+      "content": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\c4\\c48e9bb1cfce7108a08b84429a53f53e2ec95a7b5b172244b59a7aeb6646d2fe"
+    },
+    "out/snapshots/frame-11-at-49.85s.png": {
+      "hash": "310fee91c3bd66056f2762fea3c02dbe368f329267a9b03f0cf5755e0061fcd9",
+      "content": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\31\\310fee91c3bd66056f2762fea3c02dbe368f329267a9b03f0cf5755e0061fcd9"
+    },
+    "out/snapshots/frame-12-at-57.35s.png": {
+      "hash": "67c1e8beea9897f565aea01b0adb3b8697e561454a2bda939036f862afcb8f45",
+      "content": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\67\\67c1e8beea9897f565aea01b0adb3b8697e561454a2bda939036f862afcb8f45"
+    },
+    "out/snapshots/frame-13-at-63.75s.png": {
+      "hash": "6b10f2d84df7df2eecda7b2be95fe834d24a0607ece8667ee83263e882bd404e",
+      "content": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\6b\\6b10f2d84df7df2eecda7b2be95fe834d24a0607ece8667ee83263e882bd404e"
+    },
+    "out/snapshots/frame-14-at-67.85s.png": {
+      "hash": "4ee585fabe8ad76fb6e721f897285b92fa326e13808a0778422ce0f2a9afdf09",
+      "content": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\4e\\4ee585fabe8ad76fb6e721f897285b92fa326e13808a0778422ce0f2a9afdf09"
+    },
+    "out/snapshots/frame-15-at-72.8s.png": {
+      "hash": "b9f0ab17d3827680eaaf4de08ca65730b10745cde61ed964c9be9af644d296cc",
+      "content": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\b9\\b9f0ab17d3827680eaaf4de08ca65730b10745cde61ed964c9be9af644d296cc"
+    },
+    "out/snapshots/frame-16-at-77.5s.png": {
+      "hash": "72fab4c9035cff59dc76ca84083558bfe97f36ddee67d4ca9fd6588f24c1a2c8",
+      "content": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\72\\72fab4c9035cff59dc76ca84083558bfe97f36ddee67d4ca9fd6588f24c1a2c8"
+    },
+    "out/snapshots/contact-sheet-1.jpg": {
+      "hash": "1e7fa1f21de0ec6ac584ba6cee6544081c54fb1ee480ae60cff756c373e3ee15",
+      "content": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\1e\\1e7fa1f21de0ec6ac584ba6cee6544081c54fb1ee480ae60cff756c373e3ee15"
+    },
+    "out/snapshots/contact-sheet-2.jpg": {
+      "hash": "9fe8a06e872a5f6b9279d1dafdd6df30ff5acf52e501b375466c1f9447457239",
+      "content": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\9f\\9fe8a06e872a5f6b9279d1dafdd6df30ff5acf52e501b375466c1f9447457239"
+    },
+    "src/captions.html": {
+      "hash": "52e9f3214c11fc6af8bf7d4f43e3efc3af40f71a7ef46a937602ff9a449b9314",
+      "content": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\52\\52e9f3214c11fc6af8bf7d4f43e3efc3af40f71a7ef46a937602ff9a449b9314"
+    },
+    "out/snapshots/at-0.7s.png": {
+      "hash": "0c68950d2c415b5f8affc0c6d527293d7d2f0db10239d810ba7a9dce040c0580",
+      "content": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\0c\\0c68950d2c415b5f8affc0c6d527293d7d2f0db10239d810ba7a9dce040c0580"
+    },
+    "out/snapshots/at-7.9s.png": {
+      "hash": "95465c03c58c1fb7455f3cb7c79ade4e8851baed0f5ae67d1dc247e3f44b8071",
+      "content": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\95\\95465c03c58c1fb7455f3cb7c79ade4e8851baed0f5ae67d1dc247e3f44b8071"
+    },
+    "out/snapshots/at-10.1s.png": {
+      "hash": "9bf84b3c2d169f18a4172020c26453430955e5e6af09a7dd1bc018aba03bf5db",
+      "content": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\9b\\9bf84b3c2d169f18a4172020c26453430955e5e6af09a7dd1bc018aba03bf5db"
+    },
+    "out/snapshots/at-14.6s.png": {
+      "hash": "34eccf0318b9d1a69fb11e823c7bf5eb83b0ed997c286c3a524424bcf7814d20",
+      "content": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\34\\34eccf0318b9d1a69fb11e823c7bf5eb83b0ed997c286c3a524424bcf7814d20"
+    },
+    "out/snapshots/at-19s.png": {
+      "hash": "4edd76531acdac8def77377ce6b9be46a12cc6bf50008a623030ffeb185cfcf0",
+      "content": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\4e\\4edd76531acdac8def77377ce6b9be46a12cc6bf50008a623030ffeb185cfcf0"
+    },
+    "out/snapshots/at-21.95s.png": {
+      "hash": "1671cbfb755b7848cccde3a5b9eb7872eef1781c353c527d3a34c0683df6b5f3",
+      "content": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\16\\1671cbfb755b7848cccde3a5b9eb7872eef1781c353c527d3a34c0683df6b5f3"
+    },
+    "out/snapshots/at-23.5s.png": {
+      "hash": "08453d3d463df7f263af47c60ee1d81e4fd08183c04b8763ededf5b8c4ccff65",
+      "content": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\08\\08453d3d463df7f263af47c60ee1d81e4fd08183c04b8763ededf5b8c4ccff65"
+    },
+    "out/snapshots/at-26.3s.png": {
+      "hash": "a67a7b9b58c3a2b2a13e559cc1a3d68ba3dddc3956728af534cbcaf2c6afce37",
+      "content": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\a6\\a67a7b9b58c3a2b2a13e559cc1a3d68ba3dddc3956728af534cbcaf2c6afce37"
+    },
+    "out/snapshots/at-29.9s.png": {
+      "hash": "a5968dbdb835e2bda98f61b488754ee7f3f3ad802db67ab50d33420d54f54311",
+      "content": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\a5\\a5968dbdb835e2bda98f61b488754ee7f3f3ad802db67ab50d33420d54f54311"
+    },
+    "out/snapshots/at-36.5s.png": {
+      "hash": "366ba863064a4a19921860287b48828b549f53dfe6bbf713fbbd9658d3006176",
+      "content": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\36\\366ba863064a4a19921860287b48828b549f53dfe6bbf713fbbd9658d3006176"
+    },
+    "out/snapshots/at-43.1s.png": {
+      "hash": "c3aa6119561588f540095d8a39f43ad88f0f24646c04c82be2e86b6f94743be9",
+      "content": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\c3\\c3aa6119561588f540095d8a39f43ad88f0f24646c04c82be2e86b6f94743be9"
+    },
+    "out/snapshots/at-49.85s.png": {
+      "hash": "310fee91c3bd66056f2762fea3c02dbe368f329267a9b03f0cf5755e0061fcd9",
+      "content": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\31\\310fee91c3bd66056f2762fea3c02dbe368f329267a9b03f0cf5755e0061fcd9"
+    },
+    "out/snapshots/at-57.35s.png": {
+      "hash": "67c1e8beea9897f565aea01b0adb3b8697e561454a2bda939036f862afcb8f45",
+      "content": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\67\\67c1e8beea9897f565aea01b0adb3b8697e561454a2bda939036f862afcb8f45"
+    },
+    "out/snapshots/at-63.75s.png": {
+      "hash": "6b10f2d84df7df2eecda7b2be95fe834d24a0607ece8667ee83263e882bd404e",
+      "content": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\6b\\6b10f2d84df7df2eecda7b2be95fe834d24a0607ece8667ee83263e882bd404e"
+    },
+    "out/snapshots/at-67.85s.png": {
+      "hash": "4ee585fabe8ad76fb6e721f897285b92fa326e13808a0778422ce0f2a9afdf09",
+      "content": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\4e\\4ee585fabe8ad76fb6e721f897285b92fa326e13808a0778422ce0f2a9afdf09"
+    },
+    "out/snapshots/at-74s.png": {
+      "hash": "80644239e775b7dca62398dd328032d2a6b977d8e560fd90006cfe9aa3dd9607",
+      "content": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\80\\80644239e775b7dca62398dd328032d2a6b977d8e560fd90006cfe9aa3dd9607"
+    },
+    "out/snapshots/at-77.5s.png": {
+      "hash": "72fab4c9035cff59dc76ca84083558bfe97f36ddee67d4ca9fd6588f24c1a2c8",
+      "content": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\72\\72fab4c9035cff59dc76ca84083558bfe97f36ddee67d4ca9fd6588f24c1a2c8"
+    },
+    "out/snapshots/review.jpg": {
+      "hash": "7fbe9245bdcc5ab3faa635f091f9d07dcef8803783d0b56eed693aa47b4bc5d3",
+      "content": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\7f\\7fbe9245bdcc5ab3faa635f091f9d07dcef8803783d0b56eed693aa47b4bc5d3"
+    }
+  },
+  "revisions": {
+    "9fd1f2b4-2417-4726-907a-144fa81a4f83": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797425291654,
+      "endedAt": 1797425291662,
+      "files": {
+        "processed/reference-verdict.jpg": {
+          "before": null,
+          "after": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\30\\30cdb29cd585b7219e7356d38371c7a9a370a1470fcb058da4a01e95378f5aee"
+        }
+      }
+    },
+    "8145b4da-149e-4e7b-8f7e-5636aba88b00": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797425323953,
+      "endedAt": 1797425329238,
+      "files": {
+        "out/check.json": {
+          "before": null,
+          "after": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\e3\\e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "out/check.log": {
+          "before": null,
+          "after": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\e3\\e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "3acd67ee-d908-4677-a600-3bbbec06764f": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797425338732,
+      "endedAt": 1797425342077,
+      "files": {
+        "processed/capture-benchmark.mjs": {
+          "before": null,
+          "after": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\3d\\3dd461296bfcac0f3d68293b8f2add489506082e118ae82b8ebdb0659165a94b"
+        }
+      }
+    },
+    "8aea8e33-2808-4f51-985f-f06e9a822c85": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797425355440,
+      "endedAt": 1797425357453,
+      "files": {
+        "out/snapshots/frame-00-at-0.7s.png": {
+          "before": null,
+          "after": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\db\\db2bcd8c81ab5e164dcddc3bb384d5adfe28a0abd60bab11050abdc182ec9b47"
+        }
+      }
+    },
+    "0623d301-3457-4d79-919b-7b8034c4cc2b": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797425359917,
+      "endedAt": 1797425362703,
+      "files": {
+        "out/snapshots/frame-01-at-7.9s.png": {
+          "before": null,
+          "after": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\88\\88310b91b46b68e44d294e4003e888b8c6eab637860d525f5b5fad07fa438ee1"
+        },
+        "out/snapshots/frame-02-at-10.1s.png": {
+          "before": null,
+          "after": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\1a\\1ad9a93626c53e0f6c1c2182abceb74bd2873c11b69d38a8b2439153bc415bd1"
+        }
+      }
+    },
+    "fd5cb04e-600c-4f9e-b78b-bfc90c5476c3": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797425363342,
+      "endedAt": 1797425365380,
+      "files": {
+        "out/snapshots/frame-03-at-18.95s.png": {
+          "before": null,
+          "after": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\f0\\f0c9621762e4e23adde26f529b03a25ba710ef7831bd53be416680f9739ba28a"
+        }
+      }
+    },
+    "fea433ee-3ad8-4706-9df8-a8fcd1cc77db": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797425365977,
+      "endedAt": 1797425368465,
+      "files": {
+        "out/snapshots/frame-04-at-21.95s.png": {
+          "before": null,
+          "after": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\16\\1671cbfb755b7848cccde3a5b9eb7872eef1781c353c527d3a34c0683df6b5f3"
+        },
+        "out/snapshots/frame-05-at-23.5s.png": {
+          "before": null,
+          "after": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\08\\08453d3d463df7f263af47c60ee1d81e4fd08183c04b8763ededf5b8c4ccff65"
+        }
+      }
+    },
+    "65e8882f-c94c-47cd-8364-f426f201201a": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797425369095,
+      "endedAt": 1797425399873,
+      "files": {
+        "assets/benchmark-proof.png": {
+          "before": null,
+          "after": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\e2\\e210683dd6a4ef64008c88602b94d4e85f1004bf8c5051f22c7056a40038740c"
+        },
+        "out/snapshots/frame-06-at-25.95s.png": {
+          "before": null,
+          "after": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\9b\\9bac309bc1353c7d1b3af29582c1301f6d0a14bdc8dca8d82139d94ce8ecbaf1"
+        },
+        "out/snapshots/frame-07-at-29.9s.png": {
+          "before": null,
+          "after": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\a5\\a5968dbdb835e2bda98f61b488754ee7f3f3ad802db67ab50d33420d54f54311"
+        },
+        "out/snapshots/frame-08-at-34.5s.png": {
+          "before": null,
+          "after": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\ff\\ff147bcbdae902d0ad9eef3ce78defccc6a36bd8313f1ae3d2caba4032c09bdc"
+        },
+        "out/snapshots/frame-09-at-36.5s.png": {
+          "before": null,
+          "after": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\36\\366ba863064a4a19921860287b48828b549f53dfe6bbf713fbbd9658d3006176"
+        },
+        "out/snapshots/frame-10-at-43s.png": {
+          "before": null,
+          "after": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\c4\\c48e9bb1cfce7108a08b84429a53f53e2ec95a7b5b172244b59a7aeb6646d2fe"
+        },
+        "processed/working-sheet.jpg": {
+          "before": null,
+          "after": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\39\\39376804aacc2cf07cca429acadbaa5280e77c0029d7f37fbb3d817bbc7aa4c2"
+        }
+      }
+    },
+    "88d193cb-ec6c-49ec-8689-e26810603588": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797425415588,
+      "endedAt": 1797425435337,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\40\\408b73a7912310089cf44f64a157de47d1f1ae7d8815e72e80054d7699532edc",
+          "after": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\90\\900dfa2adf27cd0117c68a56cf1b50644dc78ac9c2acbe4923c1fda688ea26a5"
+        },
+        "out/snapshots/frame-11-at-49.85s.png": {
+          "before": null,
+          "after": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\31\\310fee91c3bd66056f2762fea3c02dbe368f329267a9b03f0cf5755e0061fcd9"
+        },
+        "out/snapshots/frame-12-at-57.35s.png": {
+          "before": null,
+          "after": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\67\\67c1e8beea9897f565aea01b0adb3b8697e561454a2bda939036f862afcb8f45"
+        },
+        "out/snapshots/frame-13-at-63.75s.png": {
+          "before": null,
+          "after": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\6b\\6b10f2d84df7df2eecda7b2be95fe834d24a0607ece8667ee83263e882bd404e"
+        },
+        "out/snapshots/frame-14-at-67.85s.png": {
+          "before": null,
+          "after": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\4e\\4ee585fabe8ad76fb6e721f897285b92fa326e13808a0778422ce0f2a9afdf09"
+        },
+        "out/snapshots/frame-15-at-72.8s.png": {
+          "before": null,
+          "after": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\b9\\b9f0ab17d3827680eaaf4de08ca65730b10745cde61ed964c9be9af644d296cc"
+        },
+        "out/snapshots/frame-16-at-77.5s.png": {
+          "before": null,
+          "after": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\72\\72fab4c9035cff59dc76ca84083558bfe97f36ddee67d4ca9fd6588f24c1a2c8"
+        },
+        "src/build.py": {
+          "before": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\31\\31f29a80be00dead76cadf422bbf67931fe3d7786ee7b8a68c5a9e2a036299bd",
+          "after": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\70\\70a9de58556e889df794a8f4d9eab26419a16c3436baa888ec20a7c1091a73be"
+        },
+        "src/design.css": {
+          "before": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\5f\\5f39a874165995face68638969962a29c34f07c46eed4b5abe5cbac623c186be",
+          "after": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\ba\\bab4b1d4bfcdd5163c0f7ccaa6e98e2598cd305128c3dc264e584946bb353faf"
+        },
+        "src/motion.js": {
+          "before": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\79\\7959cf1990531daccd569540876d4a294e8b7720d7f3e8d5a031cf613a4887b5",
+          "after": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\10\\10072431a4ee8895ac2d020a74fe12597bd77d1872d29f3b8a6b597c8f0f0961"
+        }
+      }
+    },
+    "a357e2ea-8fc2-416b-95d5-6cab633fcbf1": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797425437443,
+      "endedAt": 1797425438345,
+      "files": {
+        "out/check.json": {
+          "before": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\e3\\e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "after": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\8a\\8ae7a858415994a0a901ab5b7d34234ebc1c0a2e90192c879eff7b21e5a3befb"
+        }
+      }
+    },
+    "fbb4645e-8172-41d1-b1aa-d13afc055617": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797425439214,
+      "endedAt": 1797425442635,
+      "files": {
+        "out/snapshots/contact-sheet-1.jpg": {
+          "before": null,
+          "after": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\1e\\1e7fa1f21de0ec6ac584ba6cee6544081c54fb1ee480ae60cff756c373e3ee15"
+        },
+        "out/snapshots/contact-sheet-2.jpg": {
+          "before": null,
+          "after": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\9f\\9fe8a06e872a5f6b9279d1dafdd6df30ff5acf52e501b375466c1f9447457239"
+        }
+      }
+    },
+    "8ea5913d-b4bd-423e-8af7-043524ee706d": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797425466318,
+      "endedAt": 1797425468981,
+      "files": {
+        "src/build.py": {
+          "before": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\70\\70a9de58556e889df794a8f4d9eab26419a16c3436baa888ec20a7c1091a73be",
+          "after": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\38\\382f35505d69cf3f068565dbd9f0481f952447a21431fe496c7b5f40ce1917dd"
+        },
+        "src/captions.html": {
+          "before": null,
+          "after": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\52\\52e9f3214c11fc6af8bf7d4f43e3efc3af40f71a7ef46a937602ff9a449b9314"
+        }
+      }
+    },
+    "e76bfac7-06dd-459f-a258-932772973478": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797425486623,
+      "endedAt": 1797425489295,
+      "files": {
+        "out/check.json": {
+          "before": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\8a\\8ae7a858415994a0a901ab5b7d34234ebc1c0a2e90192c879eff7b21e5a3befb",
+          "after": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\cf\\cfe9268aa5738e3becb1e7d8603824dddebc5df017d6d49bf6b764cb3fdd38fa"
+        },
+        "out/check.log": {
+          "before": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\e3\\e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "after": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\87\\8780b54293345e3a855bbaed442426e8304efa2507f9405af4da5c7313f15a32"
+        }
+      }
+    },
+    "009e657a-64a6-40d2-922a-ceac3a2e6b7f": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797425500505,
+      "endedAt": 1797425502508,
+      "files": {
+        "src/design.css": {
+          "before": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\ba\\bab4b1d4bfcdd5163c0f7ccaa6e98e2598cd305128c3dc264e584946bb353faf",
+          "after": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\38\\38855698edf4722c5a160e2cde37a19d3c918fdf3ed4f10788848260bb6b7f6c"
+        }
+      }
+    },
+    "02aaa106-6a9d-4264-b6e7-caca89e738da": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797425503982,
+      "endedAt": 1797425506034,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\90\\900dfa2adf27cd0117c68a56cf1b50644dc78ac9c2acbe4923c1fda688ea26a5",
+          "after": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\43\\433c73799a0eca5ab32555d2cd7da5e23915e5e88fa18f0c73241599df2bf714"
+        }
+      }
+    },
+    "9612f251-0e35-4730-ba65-1f34028fa872": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797425508604,
+      "endedAt": 1797425510615,
+      "files": {
+        "processed/working-sheet.jpg": {
+          "before": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\39\\39376804aacc2cf07cca429acadbaa5280e77c0029d7f37fbb3d817bbc7aa4c2",
+          "after": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\18\\18b0cdd321bb550d9afed2c1c79e3be07444d66a37d2e561e08eac6108f12207"
+        }
+      }
+    },
+    "d88f7673-7500-4a39-b2f7-3b6b202d2ed5": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797425530211,
+      "endedAt": 1797425532220,
+      "files": {
+        "out/check.json": {
+          "before": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\cf\\cfe9268aa5738e3becb1e7d8603824dddebc5df017d6d49bf6b764cb3fdd38fa",
+          "after": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\e3\\e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "out/check.log": {
+          "before": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\87\\8780b54293345e3a855bbaed442426e8304efa2507f9405af4da5c7313f15a32",
+          "after": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\e3\\e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "45100544-e3f1-4604-872f-82348ff2da4b": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797425560470,
+      "endedAt": 1797425562538,
+      "files": {
+        "out/snapshots/at-0.7s.png": {
+          "before": null,
+          "after": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\0c\\0c68950d2c415b5f8affc0c6d527293d7d2f0db10239d810ba7a9dce040c0580"
+        }
+      }
+    },
+    "1b319de4-167d-4afd-bdb9-8d6ad3283aa3": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797425564756,
+      "endedAt": 1797425568661,
+      "files": {
+        "out/snapshots/at-10.1s.png": {
+          "before": null,
+          "after": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\9b\\9bf84b3c2d169f18a4172020c26453430955e5e6af09a7dd1bc018aba03bf5db"
+        },
+        "out/snapshots/at-7.9s.png": {
+          "before": null,
+          "after": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\95\\95465c03c58c1fb7455f3cb7c79ade4e8851baed0f5ae67d1dc247e3f44b8071"
+        }
+      }
+    },
+    "f497a29f-936a-4676-afe8-fe89f9fe01c3": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797425570378,
+      "endedAt": 1797425572444,
+      "files": {
+        "out/snapshots/at-14.6s.png": {
+          "before": null,
+          "after": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\34\\34eccf0318b9d1a69fb11e823c7bf5eb83b0ed997c286c3a524424bcf7814d20"
+        }
+      }
+    },
+    "06b79af1-1c6c-4918-b66e-0e21506f7653": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797425576233,
+      "endedAt": 1797425578247,
+      "files": {
+        "out/snapshots/at-19s.png": {
+          "before": null,
+          "after": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\4e\\4edd76531acdac8def77377ce6b9be46a12cc6bf50008a623030ffeb185cfcf0"
+        }
+      }
+    },
+    "17f3b581-14f5-43b6-afc2-15a7a54cd3b5": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797425580529,
+      "endedAt": 1797425583161,
+      "files": {
+        "out/snapshots/at-21.95s.png": {
+          "before": null,
+          "after": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\16\\1671cbfb755b7848cccde3a5b9eb7872eef1781c353c527d3a34c0683df6b5f3"
+        },
+        "out/snapshots/at-23.5s.png": {
+          "before": null,
+          "after": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\08\\08453d3d463df7f263af47c60ee1d81e4fd08183c04b8763ededf5b8c4ccff65"
+        }
+      }
+    },
+    "e97a7260-08ab-4122-bdb9-131a89b44ced": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797425584189,
+      "endedAt": 1797425587042,
+      "files": {
+        "out/snapshots/at-26.3s.png": {
+          "before": null,
+          "after": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\a6\\a67a7b9b58c3a2b2a13e559cc1a3d68ba3dddc3956728af534cbcaf2c6afce37"
+        },
+        "out/snapshots/at-29.9s.png": {
+          "before": null,
+          "after": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\a5\\a5968dbdb835e2bda98f61b488754ee7f3f3ad802db67ab50d33420d54f54311"
+        }
+      }
+    },
+    "50ad055d-4d11-4a93-8cdc-4ec96d63002d": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797425591583,
+      "endedAt": 1797425593644,
+      "files": {
+        "out/snapshots/at-36.5s.png": {
+          "before": null,
+          "after": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\36\\366ba863064a4a19921860287b48828b549f53dfe6bbf713fbbd9658d3006176"
+        }
+      }
+    },
+    "39cff60a-9a83-4ddd-b46b-743884409e33": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797425600901,
+      "endedAt": 1797425605577,
+      "files": {
+        "out/snapshots/at-43.1s.png": {
+          "before": null,
+          "after": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\c3\\c3aa6119561588f540095d8a39f43ad88f0f24646c04c82be2e86b6f94743be9"
+        }
+      }
+    },
+    "b228bbab-278e-4375-9bce-22f294d02ee3": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797425606388,
+      "endedAt": 1797425611330,
+      "files": {
+        "out/snapshots/at-49.85s.png": {
+          "before": null,
+          "after": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\31\\310fee91c3bd66056f2762fea3c02dbe368f329267a9b03f0cf5755e0061fcd9"
+        },
+        "out/snapshots/at-57.35s.png": {
+          "before": null,
+          "after": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\67\\67c1e8beea9897f565aea01b0adb3b8697e561454a2bda939036f862afcb8f45"
+        },
+        "out/snapshots/at-63.75s.png": {
+          "before": null,
+          "after": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\6b\\6b10f2d84df7df2eecda7b2be95fe834d24a0607ece8667ee83263e882bd404e"
+        }
+      }
+    },
+    "bbb57875-2322-4a31-bc3d-39d774f0e0e6": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797425613390,
+      "endedAt": 1797425616603,
+      "files": {
+        "out/snapshots/at-67.85s.png": {
+          "before": null,
+          "after": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\4e\\4ee585fabe8ad76fb6e721f897285b92fa326e13808a0778422ce0f2a9afdf09"
+        }
+      }
+    },
+    "63508f16-dae3-4423-bd5a-dbd63f20b4c0": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797425618222,
+      "endedAt": 1797425620806,
+      "files": {
+        "out/snapshots/at-74s.png": {
+          "before": null,
+          "after": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\80\\80644239e775b7dca62398dd328032d2a6b977d8e560fd90006cfe9aa3dd9607"
+        },
+        "out/snapshots/at-77.5s.png": {
+          "before": null,
+          "after": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\72\\72fab4c9035cff59dc76ca84083558bfe97f36ddee67d4ca9fd6588f24c1a2c8"
+        }
+      }
+    },
+    "b3ba8bd9-73e2-41fa-9e86-b279ee4c0666": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797425629736,
+      "endedAt": 1797425631771,
+      "files": {
+        "out/snapshots/review.jpg": {
+          "before": null,
+          "after": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\7f\\7fbe9245bdcc5ab3faa635f091f9d07dcef8803783d0b56eed693aa47b4bc5d3"
+        }
+      }
+    },
+    "d92e73b5-d062-47a2-8287-b0b52f391681": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797425635371,
+      "endedAt": 1797425637751,
+      "files": {
+        "out/check.json": {
+          "before": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\e3\\e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "after": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\cd\\cde72418471a0eb038a664ee6244986d66b4f3340526d323363b6a1f198fad31"
+        },
+        "out/check.log": {
+          "before": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\e3\\e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "after": "C:\\Users\\דניאל\\.cache\\hyperframes\\history\\14ea51fd-3054-4dcd-96a6-ea1fe94f3acf\\blobs\\a5\\a581ae45f412120837b6de0863062b636e04b1792ec1efc582601890c02d08ef"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": {
+      "revision": null,
+      "id": "5d5957e9-a017-4619-a220-9e13e1323827"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "id": "5d5957e9-a017-4619-a220-9e13e1323827",
+        "scope": "project",
+        "report": "C:\\Users\\דניאל\\Documents\\ChatGPT\\calude edit- trial 2\\bibas-cut\\.hyperframes\\artifacts\\checks\\5d5957e9-a017-4619-a220-9e13e1323827.json",
+        "metadata": {
+          "ok": true,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "strict": false,
+            "snapshots": false,
+            "safeZones": [
+              "tiktok",
+              "reels",
+              "shorts"
+            ],
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1797425634165,
+        "contentHash": "4b3db94ea7c5826a488b6a20ad1e8bd3a22f624ccb8225a96d81ccad93014def",
+        "revision": null,
+        "inputFingerprint": "09746d5cfe52e4dc422740e701578796c0f0fc135a7ce4e34a6fea3efbf212f3",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": {
+      "revision": null,
+      "id": "fd35f205-3905-4c54-8252-7b9e2c4006a4-16"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "scope": "full",
+        "id": "dd227aa2-d063-4e57-bb15-74d41d95605c-0",
+        "image": "C:\\Users\\דניאל\\Documents\\ChatGPT\\calude edit- trial 2\\bibas-cut\\out\\snapshots\\frame-00-at-0.7s.png",
+        "time": 0.7,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797425434749,
+        "contentHash": "db2bcd8c81ab5e164dcddc3bb384d5adfe28a0abd60bab11050abdc182ec9b47",
+        "revision": null,
+        "inputFingerprint": "7ddf191ed9fc89937bb64cad36d5095f938cbea4da190a570a348a8ad0a1b73d",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "dd227aa2-d063-4e57-bb15-74d41d95605c-1",
+        "image": "C:\\Users\\דניאל\\Documents\\ChatGPT\\calude edit- trial 2\\bibas-cut\\out\\snapshots\\frame-01-at-7.9s.png",
+        "time": 7.9,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797425434749,
+        "contentHash": "88310b91b46b68e44d294e4003e888b8c6eab637860d525f5b5fad07fa438ee1",
+        "revision": null,
+        "inputFingerprint": "7ddf191ed9fc89937bb64cad36d5095f938cbea4da190a570a348a8ad0a1b73d",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "dd227aa2-d063-4e57-bb15-74d41d95605c-2",
+        "image": "C:\\Users\\דניאל\\Documents\\ChatGPT\\calude edit- trial 2\\bibas-cut\\out\\snapshots\\frame-02-at-10.1s.png",
+        "time": 10.1,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797425434751,
+        "contentHash": "1ad9a93626c53e0f6c1c2182abceb74bd2873c11b69d38a8b2439153bc415bd1",
+        "revision": null,
+        "inputFingerprint": "7ddf191ed9fc89937bb64cad36d5095f938cbea4da190a570a348a8ad0a1b73d",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "dd227aa2-d063-4e57-bb15-74d41d95605c-3",
+        "image": "C:\\Users\\דניאל\\Documents\\ChatGPT\\calude edit- trial 2\\bibas-cut\\out\\snapshots\\frame-03-at-18.95s.png",
+        "time": 18.95,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797425434751,
+        "contentHash": "f0c9621762e4e23adde26f529b03a25ba710ef7831bd53be416680f9739ba28a",
+        "revision": null,
+        "inputFingerprint": "7ddf191ed9fc89937bb64cad36d5095f938cbea4da190a570a348a8ad0a1b73d",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "dd227aa2-d063-4e57-bb15-74d41d95605c-4",
+        "image": "C:\\Users\\דניאל\\Documents\\ChatGPT\\calude edit- trial 2\\bibas-cut\\out\\snapshots\\frame-04-at-21.95s.png",
+        "time": 21.95,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797425434752,
+        "contentHash": "1671cbfb755b7848cccde3a5b9eb7872eef1781c353c527d3a34c0683df6b5f3",
+        "revision": null,
+        "inputFingerprint": "7ddf191ed9fc89937bb64cad36d5095f938cbea4da190a570a348a8ad0a1b73d",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "dd227aa2-d063-4e57-bb15-74d41d95605c-5",
+        "image": "C:\\Users\\דניאל\\Documents\\ChatGPT\\calude edit- trial 2\\bibas-cut\\out\\snapshots\\frame-05-at-23.5s.png",
+        "time": 23.5,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797425434755,
+        "contentHash": "08453d3d463df7f263af47c60ee1d81e4fd08183c04b8763ededf5b8c4ccff65",
+        "revision": null,
+        "inputFingerprint": "7ddf191ed9fc89937bb64cad36d5095f938cbea4da190a570a348a8ad0a1b73d",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "dd227aa2-d063-4e57-bb15-74d41d95605c-6",
+        "image": "C:\\Users\\דניאל\\Documents\\ChatGPT\\calude edit- trial 2\\bibas-cut\\out\\snapshots\\frame-06-at-25.95s.png",
+        "time": 25.95,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797425434771,
+        "contentHash": "9bac309bc1353c7d1b3af29582c1301f6d0a14bdc8dca8d82139d94ce8ecbaf1",
+        "revision": null,
+        "inputFingerprint": "7ddf191ed9fc89937bb64cad36d5095f938cbea4da190a570a348a8ad0a1b73d",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "dd227aa2-d063-4e57-bb15-74d41d95605c-7",
+        "image": "C:\\Users\\דניאל\\Documents\\ChatGPT\\calude edit- trial 2\\bibas-cut\\out\\snapshots\\frame-07-at-29.9s.png",
+        "time": 29.9,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797425434776,
+        "contentHash": "a5968dbdb835e2bda98f61b488754ee7f3f3ad802db67ab50d33420d54f54311",
+        "revision": null,
+        "inputFingerprint": "7ddf191ed9fc89937bb64cad36d5095f938cbea4da190a570a348a8ad0a1b73d",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "dd227aa2-d063-4e57-bb15-74d41d95605c-8",
+        "image": "C:\\Users\\דניאל\\Documents\\ChatGPT\\calude edit- trial 2\\bibas-cut\\out\\snapshots\\frame-08-at-34.5s.png",
+        "time": 34.5,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797425434778,
+        "contentHash": "ff147bcbdae902d0ad9eef3ce78defccc6a36bd8313f1ae3d2caba4032c09bdc",
+        "revision": null,
+        "inputFingerprint": "7ddf191ed9fc89937bb64cad36d5095f938cbea4da190a570a348a8ad0a1b73d",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "dd227aa2-d063-4e57-bb15-74d41d95605c-9",
+        "image": "C:\\Users\\דניאל\\Documents\\ChatGPT\\calude edit- trial 2\\bibas-cut\\out\\snapshots\\frame-09-at-36.5s.png",
+        "time": 36.5,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797425434787,
+        "contentHash": "366ba863064a4a19921860287b48828b549f53dfe6bbf713fbbd9658d3006176",
+        "revision": null,
+        "inputFingerprint": "7ddf191ed9fc89937bb64cad36d5095f938cbea4da190a570a348a8ad0a1b73d",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "dd227aa2-d063-4e57-bb15-74d41d95605c-10",
+        "image": "C:\\Users\\דניאל\\Documents\\ChatGPT\\calude edit- trial 2\\bibas-cut\\out\\snapshots\\frame-10-at-43s.png",
+        "time": 43,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797425434798,
+        "contentHash": "c48e9bb1cfce7108a08b84429a53f53e2ec95a7b5b172244b59a7aeb6646d2fe",
+        "revision": null,
+        "inputFingerprint": "7ddf191ed9fc89937bb64cad36d5095f938cbea4da190a570a348a8ad0a1b73d",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "dd227aa2-d063-4e57-bb15-74d41d95605c-11",
+        "image": "C:\\Users\\דניאל\\Documents\\ChatGPT\\calude edit- trial 2\\bibas-cut\\out\\snapshots\\frame-11-at-49.85s.png",
+        "time": 49.85,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797425434804,
+        "contentHash": "310fee91c3bd66056f2762fea3c02dbe368f329267a9b03f0cf5755e0061fcd9",
+        "revision": null,
+        "inputFingerprint": "7ddf191ed9fc89937bb64cad36d5095f938cbea4da190a570a348a8ad0a1b73d",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "dd227aa2-d063-4e57-bb15-74d41d95605c-12",
+        "image": "C:\\Users\\דניאל\\Documents\\ChatGPT\\calude edit- trial 2\\bibas-cut\\out\\snapshots\\frame-12-at-57.35s.png",
+        "time": 57.35,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797425434819,
+        "contentHash": "67c1e8beea9897f565aea01b0adb3b8697e561454a2bda939036f862afcb8f45",
+        "revision": null,
+        "inputFingerprint": "7ddf191ed9fc89937bb64cad36d5095f938cbea4da190a570a348a8ad0a1b73d",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "dd227aa2-d063-4e57-bb15-74d41d95605c-13",
+        "image": "C:\\Users\\דניאל\\Documents\\ChatGPT\\calude edit- trial 2\\bibas-cut\\out\\snapshots\\frame-13-at-63.75s.png",
+        "time": 63.75,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797425434827,
+        "contentHash": "6b10f2d84df7df2eecda7b2be95fe834d24a0607ece8667ee83263e882bd404e",
+        "revision": null,
+        "inputFingerprint": "7ddf191ed9fc89937bb64cad36d5095f938cbea4da190a570a348a8ad0a1b73d",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "dd227aa2-d063-4e57-bb15-74d41d95605c-14",
+        "image": "C:\\Users\\דניאל\\Documents\\ChatGPT\\calude edit- trial 2\\bibas-cut\\out\\snapshots\\frame-14-at-67.85s.png",
+        "time": 67.85,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797425434829,
+        "contentHash": "4ee585fabe8ad76fb6e721f897285b92fa326e13808a0778422ce0f2a9afdf09",
+        "revision": null,
+        "inputFingerprint": "7ddf191ed9fc89937bb64cad36d5095f938cbea4da190a570a348a8ad0a1b73d",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "dd227aa2-d063-4e57-bb15-74d41d95605c-15",
+        "image": "C:\\Users\\דניאל\\Documents\\ChatGPT\\calude edit- trial 2\\bibas-cut\\out\\snapshots\\frame-15-at-72.8s.png",
+        "time": 72.8,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797425434831,
+        "contentHash": "b9f0ab17d3827680eaaf4de08ca65730b10745cde61ed964c9be9af644d296cc",
+        "revision": null,
+        "inputFingerprint": "7ddf191ed9fc89937bb64cad36d5095f938cbea4da190a570a348a8ad0a1b73d",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "dd227aa2-d063-4e57-bb15-74d41d95605c-16",
+        "image": "C:\\Users\\דניאל\\Documents\\ChatGPT\\calude edit- trial 2\\bibas-cut\\out\\snapshots\\frame-16-at-77.5s.png",
+        "time": 77.5,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797425434833,
+        "contentHash": "72fab4c9035cff59dc76ca84083558bfe97f36ddee67d4ca9fd6588f24c1a2c8",
+        "revision": null,
+        "inputFingerprint": "7ddf191ed9fc89937bb64cad36d5095f938cbea4da190a570a348a8ad0a1b73d",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "fd35f205-3905-4c54-8252-7b9e2c4006a4-0",
+        "image": "C:\\Users\\דניאל\\Documents\\ChatGPT\\calude edit- trial 2\\bibas-cut\\out\\snapshots\\at-0.7s.png",
+        "time": 0.7,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797425628737,
+        "contentHash": "0c68950d2c415b5f8affc0c6d527293d7d2f0db10239d810ba7a9dce040c0580",
+        "revision": null,
+        "inputFingerprint": "09746d5cfe52e4dc422740e701578796c0f0fc135a7ce4e34a6fea3efbf212f3",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "fd35f205-3905-4c54-8252-7b9e2c4006a4-1",
+        "image": "C:\\Users\\דניאל\\Documents\\ChatGPT\\calude edit- trial 2\\bibas-cut\\out\\snapshots\\at-7.9s.png",
+        "time": 7.9,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797425628749,
+        "contentHash": "95465c03c58c1fb7455f3cb7c79ade4e8851baed0f5ae67d1dc247e3f44b8071",
+        "revision": null,
+        "inputFingerprint": "09746d5cfe52e4dc422740e701578796c0f0fc135a7ce4e34a6fea3efbf212f3",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "fd35f205-3905-4c54-8252-7b9e2c4006a4-2",
+        "image": "C:\\Users\\דניאל\\Documents\\ChatGPT\\calude edit- trial 2\\bibas-cut\\out\\snapshots\\at-10.1s.png",
+        "time": 10.1,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797425628758,
+        "contentHash": "9bf84b3c2d169f18a4172020c26453430955e5e6af09a7dd1bc018aba03bf5db",
+        "revision": null,
+        "inputFingerprint": "09746d5cfe52e4dc422740e701578796c0f0fc135a7ce4e34a6fea3efbf212f3",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "fd35f205-3905-4c54-8252-7b9e2c4006a4-3",
+        "image": "C:\\Users\\דניאל\\Documents\\ChatGPT\\calude edit- trial 2\\bibas-cut\\out\\snapshots\\at-14.6s.png",
+        "time": 14.6,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797425628767,
+        "contentHash": "34eccf0318b9d1a69fb11e823c7bf5eb83b0ed997c286c3a524424bcf7814d20",
+        "revision": null,
+        "inputFingerprint": "09746d5cfe52e4dc422740e701578796c0f0fc135a7ce4e34a6fea3efbf212f3",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "fd35f205-3905-4c54-8252-7b9e2c4006a4-4",
+        "image": "C:\\Users\\דניאל\\Documents\\ChatGPT\\calude edit- trial 2\\bibas-cut\\out\\snapshots\\at-19s.png",
+        "time": 19,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797425628777,
+        "contentHash": "4edd76531acdac8def77377ce6b9be46a12cc6bf50008a623030ffeb185cfcf0",
+        "revision": null,
+        "inputFingerprint": "09746d5cfe52e4dc422740e701578796c0f0fc135a7ce4e34a6fea3efbf212f3",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "fd35f205-3905-4c54-8252-7b9e2c4006a4-5",
+        "image": "C:\\Users\\דניאל\\Documents\\ChatGPT\\calude edit- trial 2\\bibas-cut\\out\\snapshots\\at-21.95s.png",
+        "time": 21.95,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797425628781,
+        "contentHash": "1671cbfb755b7848cccde3a5b9eb7872eef1781c353c527d3a34c0683df6b5f3",
+        "revision": null,
+        "inputFingerprint": "09746d5cfe52e4dc422740e701578796c0f0fc135a7ce4e34a6fea3efbf212f3",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "fd35f205-3905-4c54-8252-7b9e2c4006a4-6",
+        "image": "C:\\Users\\דניאל\\Documents\\ChatGPT\\calude edit- trial 2\\bibas-cut\\out\\snapshots\\at-23.5s.png",
+        "time": 23.5,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797425628789,
+        "contentHash": "08453d3d463df7f263af47c60ee1d81e4fd08183c04b8763ededf5b8c4ccff65",
+        "revision": null,
+        "inputFingerprint": "09746d5cfe52e4dc422740e701578796c0f0fc135a7ce4e34a6fea3efbf212f3",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "fd35f205-3905-4c54-8252-7b9e2c4006a4-7",
+        "image": "C:\\Users\\דניאל\\Documents\\ChatGPT\\calude edit- trial 2\\bibas-cut\\out\\snapshots\\at-26.3s.png",
+        "time": 26.3,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797425628795,
+        "contentHash": "a67a7b9b58c3a2b2a13e559cc1a3d68ba3dddc3956728af534cbcaf2c6afce37",
+        "revision": null,
+        "inputFingerprint": "09746d5cfe52e4dc422740e701578796c0f0fc135a7ce4e34a6fea3efbf212f3",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "fd35f205-3905-4c54-8252-7b9e2c4006a4-8",
+        "image": "C:\\Users\\דניאל\\Documents\\ChatGPT\\calude edit- trial 2\\bibas-cut\\out\\snapshots\\at-29.9s.png",
+        "time": 29.9,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797425628805,
+        "contentHash": "a5968dbdb835e2bda98f61b488754ee7f3f3ad802db67ab50d33420d54f54311",
+        "revision": null,
+        "inputFingerprint": "09746d5cfe52e4dc422740e701578796c0f0fc135a7ce4e34a6fea3efbf212f3",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "fd35f205-3905-4c54-8252-7b9e2c4006a4-9",
+        "image": "C:\\Users\\דניאל\\Documents\\ChatGPT\\calude edit- trial 2\\bibas-cut\\out\\snapshots\\at-36.5s.png",
+        "time": 36.5,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797425628814,
+        "contentHash": "366ba863064a4a19921860287b48828b549f53dfe6bbf713fbbd9658d3006176",
+        "revision": null,
+        "inputFingerprint": "09746d5cfe52e4dc422740e701578796c0f0fc135a7ce4e34a6fea3efbf212f3",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "fd35f205-3905-4c54-8252-7b9e2c4006a4-10",
+        "image": "C:\\Users\\דניאל\\Documents\\ChatGPT\\calude edit- trial 2\\bibas-cut\\out\\snapshots\\at-43.1s.png",
+        "time": 43.1,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797425628839,
+        "contentHash": "c3aa6119561588f540095d8a39f43ad88f0f24646c04c82be2e86b6f94743be9",
+        "revision": null,
+        "inputFingerprint": "09746d5cfe52e4dc422740e701578796c0f0fc135a7ce4e34a6fea3efbf212f3",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "fd35f205-3905-4c54-8252-7b9e2c4006a4-11",
+        "image": "C:\\Users\\דניאל\\Documents\\ChatGPT\\calude edit- trial 2\\bibas-cut\\out\\snapshots\\at-49.85s.png",
+        "time": 49.85,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797425628848,
+        "contentHash": "310fee91c3bd66056f2762fea3c02dbe368f329267a9b03f0cf5755e0061fcd9",
+        "revision": null,
+        "inputFingerprint": "09746d5cfe52e4dc422740e701578796c0f0fc135a7ce4e34a6fea3efbf212f3",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "fd35f205-3905-4c54-8252-7b9e2c4006a4-12",
+        "image": "C:\\Users\\דניאל\\Documents\\ChatGPT\\calude edit- trial 2\\bibas-cut\\out\\snapshots\\at-57.35s.png",
+        "time": 57.35,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797425628854,
+        "contentHash": "67c1e8beea9897f565aea01b0adb3b8697e561454a2bda939036f862afcb8f45",
+        "revision": null,
+        "inputFingerprint": "09746d5cfe52e4dc422740e701578796c0f0fc135a7ce4e34a6fea3efbf212f3",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "fd35f205-3905-4c54-8252-7b9e2c4006a4-13",
+        "image": "C:\\Users\\דניאל\\Documents\\ChatGPT\\calude edit- trial 2\\bibas-cut\\out\\snapshots\\at-63.75s.png",
+        "time": 63.75,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797425628864,
+        "contentHash": "6b10f2d84df7df2eecda7b2be95fe834d24a0607ece8667ee83263e882bd404e",
+        "revision": null,
+        "inputFingerprint": "09746d5cfe52e4dc422740e701578796c0f0fc135a7ce4e34a6fea3efbf212f3",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "fd35f205-3905-4c54-8252-7b9e2c4006a4-14",
+        "image": "C:\\Users\\דניאל\\Documents\\ChatGPT\\calude edit- trial 2\\bibas-cut\\out\\snapshots\\at-67.85s.png",
+        "time": 67.85,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797425628871,
+        "contentHash": "4ee585fabe8ad76fb6e721f897285b92fa326e13808a0778422ce0f2a9afdf09",
+        "revision": null,
+        "inputFingerprint": "09746d5cfe52e4dc422740e701578796c0f0fc135a7ce4e34a6fea3efbf212f3",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "fd35f205-3905-4c54-8252-7b9e2c4006a4-15",
+        "image": "C:\\Users\\דניאל\\Documents\\ChatGPT\\calude edit- trial 2\\bibas-cut\\out\\snapshots\\at-74s.png",
+        "time": 74,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797425628876,
+        "contentHash": "80644239e775b7dca62398dd328032d2a6b977d8e560fd90006cfe9aa3dd9607",
+        "revision": null,
+        "inputFingerprint": "09746d5cfe52e4dc422740e701578796c0f0fc135a7ce4e34a6fea3efbf212f3",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "fd35f205-3905-4c54-8252-7b9e2c4006a4-16",
+        "image": "C:\\Users\\דניאל\\Documents\\ChatGPT\\calude edit- trial 2\\bibas-cut\\out\\snapshots\\at-77.5s.png",
+        "time": 77.5,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797425628881,
+        "contentHash": "72fab4c9035cff59dc76ca84083558bfe97f36ddee67d4ca9fd6588f24c1a2c8",
+        "revision": null,
+        "inputFingerprint": "09746d5cfe52e4dc422740e701578796c0f0fc135a7ce4e34a6fea3efbf212f3",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      }
+    ]
+  }
+}

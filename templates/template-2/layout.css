@@ -1,0 +1,61 @@
+/* Template 2 base layout for a 1080 × 1920 HyperFrames root. */
+.template-2 {
+  position: relative;
+  width: 1080px;
+  height: 1920px;
+  overflow: hidden;
+  isolation: isolate;
+  color: var(--template-text, #fff);
+  background:
+    radial-gradient(ellipse at 18% 47%, var(--template-blue-light, #123b9b), transparent 56%),
+    radial-gradient(ellipse at 92% 39%, var(--template-violet-light, #391b79), transparent 49%),
+    var(--template-background, #070d2b);
+}
+
+.template-2__graphics {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+.template-2__presenter {
+  position: absolute;
+  z-index: 2;
+  width: var(--presenter-width, 1080px);
+  height: var(--presenter-height, 1920px);
+  left: var(--presenter-left, 0px);
+  bottom: var(--presenter-bottom, 0px);
+  object-fit: contain;
+  object-position: center bottom;
+}
+
+.template-2__captions {
+  position: absolute;
+  z-index: 3;
+  top: var(--caption-top, 155px);
+  left: 162px;
+  right: 162px;
+  min-height: 110px;
+  display: grid;
+  place-items: center;
+}
+
+.template-2__caption-pill {
+  box-sizing: border-box;
+  max-width: 100%;
+  padding: 10px 24px;
+  border-radius: 100px;
+  background: var(--template-caption-background, #09112e);
+  color: var(--template-caption-text, #fff);
+}
+
+.template-2__caption-pill .is-active {
+  color: var(--template-caption-highlight, #76e8ff);
+}
+
+.template-2__card {
+  color: var(--template-text, #fff);
+  background: var(--template-surface, #101c49e6);
+  border: 1px solid var(--template-accent, #37dcff);
+  border-radius: 24px;
+}

@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="he" data-resolution="portrait">
+<head><meta charset="utf-8"><meta name="viewport" content="width=1080, height=1920">
+<script src="assets/gsap.min.js"></script><style>@font-face{font-family:Heebo;src:url("assets/fonts/Heebo.ttf") format("truetype");font-weight:400 900;font-display:block}
+:root{--pink:#e11d8f;--light:#ff8acb;--violet:#bf8dff;--ink:#fff7ff;--muted:#e9d2f7;--amber:#ffb068;--lime:#d1f88b}
+*{box-sizing:border-box}
+html,body,#root{width:1080px;height:1920px;margin:0;overflow:hidden}
+#root{position:relative;isolation:isolate;background:radial-gradient(ellipse at 50% 43%,#1a0a36,#0a0314 81%);color:var(--ink);font-family:Heebo,sans-serif}
+[dir=ltr]{unicode-bidi:isolate}
+.ground-grid{position:absolute;inset:0;opacity:.2;pointer-events:none;background:linear-gradient(#bb86fe25 1px,transparent 1px),linear-gradient(90deg,#bb86fe25 1px,transparent 1px);background-size:51px 51px;mask-image:radial-gradient(ellipse at 50% 34%,black 0%,transparent 68%)}
+.stage{position:absolute;inset:0;visibility:hidden;z-index:1}
+.plate{position:absolute;left:70px;top:120px;width:940px;height:840px;border:1.5px solid #a855f773;border-radius:28px;background:linear-gradient(152deg,#44216745,transparent 63%),rgba(28,12,58,.85);box-shadow:0 18px 76px #742db83b,inset 0 0 38px #b96af71d;direction:ltr;isolation:isolate}
+.art{position:absolute;inset:168px 127px 104px 78px;direction:ltr}
+.stage.proof .plate{background:#1c0c3a39}
+.cue{position:relative}
+.badge{display:inline-block;color:white;font-size:32px;font-weight:900;padding:6px 22px;border-radius:100px;background:#b81572;box-shadow:0 0 23px #e11d8f60;white-space:nowrap}
+.number{display:inline-flex;gap:0;direction:ltr;unicode-bidi:isolate;font-variant-numeric:tabular-nums;letter-spacing:-.045em}
+.number i{font-style:normal;display:inline-block}
+.stat{display:grid;justify-items:center;font-size:110px;font-weight:900;line-height:1.02}
+.stat small,.elapsed small{display:block;font-size:32px;font-weight:700;color:var(--muted);letter-spacing:0;line-height:1.35}
+.stat strong{font-size:110px;line-height:1.04;font-variant-numeric:tabular-nums}
+.benchmark-label{text-align:center;font-weight:900;font-size:64px;line-height:1.08;padding-top:20px;margin-bottom:16px;color:var(--ink)}
+.benches{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.lane{position:relative;min-height:236px;padding:25px 19px;text-align:center;border-radius:23px;border:1.5px solid #bf8dff92;background:#291641;overflow:hidden}
+.lane b{font-size:33px;color:#f9e7ff}
+.lane strong{display:block;font-size:65px;letter-spacing:-.05em;line-height:1.08;margin-top:7px}
+.lane small{display:block;color:#e7c0f5;font-size:28px}
+.challenger{border-color:#d456ae;background:#371547}
+.challenger strong{color:#ffd3ef}
+.page-line{display:flex;gap:8px;justify-content:center;margin:24px 0 13px}
+.page-line i{width:44px;height:34px;border-radius:5px;border:1px solid #be8cdd;background:repeating-linear-gradient(#6a448a 0px,#6a448a 3px,#331a50 4px,#331a50 8px)}
+.bench-source{position:absolute;top:373px;left:24px;right:24px;height:124px;border:1px solid #b478dd;border-radius:13px;background:url("assets/benchmark-proof.png") center/100% 100%;box-shadow:0 9px 25px #0b021a9e;opacity:0}
+.bench-source i{position:absolute;left:1.9%;right:2.8%;top:48%;height:42%;background:#fa44b81a;border:1.5px solid #e96ab7;border-radius:6px;transform-origin:left}
+.bench-result{position:absolute;top:404px;width:100%;color:#ffbaea;text-shadow:0 0 34px #c13292;text-align:center}
+.bench-open{position:absolute;right:7px;top:492px}
+.lane-signal{display:block;position:absolute;height:3px;width:100%;background:#e44ab5;box-shadow:0 0 12px #ff56c4}
+.node{background:#281640;border:1.5px solid #9c64d3;border-radius:18px;display:grid;place-items:center;min-height:85px;text-align:center;padding:12px 18px;font-weight:900;font-size:34px;line-height:1.11;white-space:nowrap}
+.node.accent{border-color:#ee65ba;background:#4a1a52;color:#ffe4f6;box-shadow:0 0 35px #e11d8f4f}
+.flow{display:grid;grid-template-columns:auto 1fr auto 1fr auto;align-items:center;gap:15px}
+.large-flow{margin-top:173px}
+.wire{height:5px;position:relative;border-radius:5px;background:#b079e479;transform-origin:left}
+.wire i{display:block;width:14px;height:14px;border-radius:50%;position:absolute;top:-4px;left:0;background:currentColor;box-shadow:0 0 18px currentColor}
+.wire.lime{color:var(--lime);background:#92c96561}
+.wire.amber{color:var(--amber);background:#d0775085}
+.low-verdict{text-align:right;margin-top:36px;padding-right:16px}
+.verdict{border-radius:50%;border:3px solid var(--lime);color:var(--lime);background:#252d2a;display:inline-grid;place-items:center;font-size:72px;height:105px;width:105px;line-height:1}
+.window{width:100%;overflow:hidden;border:1.5px solid #c18cf48c;border-radius:18px;background:#201035;box-shadow:0 22px 40px #09051177}
+.window-bar{display:flex;align-items:center;gap:7px;padding:12px 18px 11px;background:#140b25;border-bottom:1px solid #804fa360;color:#ead6f7;font-size:30px}
+.window-bar i{background:#8d5db3;height:8px;width:8px;border-radius:50%}
+.window-bar i:first-child{background:#fa6bbd}
+.window-bar b{margin-left:12px}
+.run-query,.settings{min-height:92px;display:flex;align-items:center;justify-content:flex-start;gap:17px;padding:14px 24px;border-bottom:1px solid #784e9b82;font-size:35px;font-weight:900}
+.run-query .cue,.settings .cue{background:#321c51;border-radius:9px;border:1px solid #b379dc69;padding:7px 13px}
+.run-output{display:grid;grid-template-columns:1.4fr 1fr;gap:30px;padding:30px 24px 26px;min-height:299px}
+.tile-grid{display:grid;grid-template-columns:repeat(5,1fr);grid-template-rows:repeat(3,1fr);gap:9px}
+.tile-grid i{display:block;background:#3c2457;border:1px solid #8560a7;border-radius:9px}
+.run-metrics{display:grid;align-content:start;justify-items:center;gap:15px}
+.elapsed{text-align:center;line-height:1;font-weight:900;color:white}
+.elapsed b{font-size:63px;font-variant-numeric:tabular-nums}
+.elapsed.pink b{color:#ff9cdb}
+.run-payoff{position:absolute;top:465px;left:0;width:100%;text-align:center}
+.run-payoff .stat{font-size:88px;color:#ffcce9}
+.contact-detail{position:absolute;inset:74px 12px auto;padding:24px;background:#261238;border:1.5px solid #ef63b8;border-radius:18px;box-shadow:0 18px 62px #0a0317bf}
+.contact-detail b{font-size:43px;display:block;padding-bottom:8px}
+.table-row{display:grid;grid-template-columns:1.7fr 1fr .55fr;gap:8px;padding:12px 16px;font-size:31px;border-bottom:1px solid #896aa669;text-align:left}
+.contact-detail .table-row{grid-template-columns:1fr 2fr}
+.rank-list{padding-top:92px;display:grid;gap:28px}
+.record{display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:95px;padding:12px 20px;border-radius:15px;border:1.5px solid #9e69d2;background:#2a1645;font-size:33px}
+.record strong{color:#efbbf2;font-size:39px}
+.rank-list .cue{justify-self:end}
+.price-link{position:absolute;left:11px;top:-23px;font-size:30px;font-weight:700;letter-spacing:.015em}
+.price-table{position:absolute;left:0;right:0;top:32px;height:472px;background:url("assets/pricing-focus.png") center/100% 100%;border-radius:17px;opacity:.57;transform-origin:28% 62%}
+.row-focus{position:absolute;inset:54% 1.4% auto;height:14%;border:4px solid #ff58bc;border-radius:9px;box-shadow:0 0 27px #ec489994,inset 0 0 17px #f665a64f;background:#de239435;transform-origin:left}
+.price-path{position:absolute;left:11px;top:312px;width:67%}
+.price-path .cue{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:13px}
+.price-result{position:absolute;right:0;bottom:-16px}
+.price-result .stat{display:flex;align-items:center;gap:19px;background:#251037;padding:15px 23px;border-radius:20px;border:2px solid #e060ac;font-size:89px;box-shadow:0 11px 42px #0a061baa;color:#ffd2ed}
+.extract-top{grid-template-columns:auto 1fr auto;position:absolute;top:59px;left:4px;right:3px}
+.extract-detail{position:absolute;top:190px;left:0;width:57%}
+.monocode{font:700 32px/1.6 Consolas,monospace;color:#f0b1f1;padding:20px 25px;text-align:left}
+.monocode b{color:#ffd4eb}
+.extract-question{position:absolute;right:5px;top:208px;display:grid;justify-items:center;gap:22px}
+.question{font-size:34px}
+.repo-surface{position:absolute;inset:-128px -80px -105px;background:linear-gradient(#180a2f48,#1a0a3680),url("assets/repo-proof.png") center top/cover;opacity:0;mask-image:linear-gradient(black 35%,transparent 99%);}
+.repo-key{position:relative;display:grid;gap:15px;max-width:510px}
+.chip-name{direction:ltr}
+.repo-total{position:absolute;bottom:0;right:0;text-align:center}
+.repo-total .stat{border:1.5px solid #ed62b6;border-radius:22px;background:#2e1449e8;padding:12px 29px;color:#ffd9f0;text-shadow:0 0 28px #ec489951}
+.repo-total .stat strong{font-size:97px}
+.settings{font-size:30px;gap:9px}
+.rerun-rows{min-height:345px;padding:19px;display:grid;align-content:start;justify-items:stretch;gap:15px}
+.rerun-rows>.cue:first-child{justify-self:start}
+.spreadsheet{background:#f8f1fb;color:#2e1c3a;min-height:254px}
+.spreadsheet>.table-row{background:#d6bde7;font-weight:900}
+.spreadsheet .cue:nth-child(odd) .table-row{background:#f1e4f5}
+.export-destinations{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:25px}
+.terminal{margin-top:59px;min-height:349px}
+.terminal .monocode{font-size:39px}
+.prompt{color:var(--lime)}
+.terminal-badge{margin-top:23px}
+.sign-flow{grid-template-columns:auto 1fr 1fr;margin-top:91px}
+.sign-branches{display:grid;gap:14px}
+.closing-fold{padding:80px 27px 0}
+.comment{display:flex;justify-content:space-between;align-items:center;min-height:149px;padding:16px 28px;border:2px solid #e957a6;border-radius:30px;background:#35154a}
+.comment b{font-size:101px;line-height:1.08}
+.send{font-size:58px;border-radius:100%;background:#bd1976;height:83px;width:83px;text-align:center;line-height:83px}
+.resource{margin-top:27px;border:1.5px solid #ae6ddb;border-radius:20px;padding:28px;font-size:47px;background:#28153f;display:flex;justify-content:space-between;align-items:center}
+.resource i{width:100px;height:50px;background:repeating-linear-gradient(#6d4a8e 0 3px,transparent 4px 10px);border-radius:6px}
+.avatar{position:absolute;left:210px;top:1140px;width:660px;height:780px;z-index:4;mask-image:linear-gradient(90deg,transparent 0%,black 1.2%,black 98.8%,transparent 100%)}
+.caption{position:absolute;z-index:5;left:300px;right:300px;top:1010px;height:110px;display:flex;align-items:center;justify-content:center;visibility:hidden}
+.caption-pill{direction:rtl;display:inline-flex;align-items:center;gap:1px;background:rgba(15,7,30,.85);border:1.5px solid #ae76dd80;border-radius:48px;padding:9px 12px;box-shadow:0 12px 32px #060310a3;white-space:nowrap;font-size:49px;font-weight:900;line-height:1.28}
+.caption-word{display:inline-block;padding:0 8px;border-radius:35px;background:rgb(225 29 143 / var(--active,0));box-shadow:0 0 24px rgb(225 29 143 / calc(var(--active,0) * .58))}
+</style></head>
+<body>
+<main id="root" dir="rtl" data-composition-id="main" data-start="0" data-duration="78.2" data-width="1080" data-height="1920" data-fps="30">
+<div class="ground-grid"></div>
+<section id="stage-benchmark" class="clip stage" data-chapter="benchmark" data-start="0" data-duration="12.570" data-track-index="1" data-layout-allow-overlap><div class="plate"><div class="art"><div class="benchmark-label" dir="rtl">אותו מבחן</div><div class="benches"><div class="lane"><b dir="ltr">Claude Sonnet</b><div class="page-line"><i></i><i></i><i></i></div><div class="cue" data-at="3.64" data-effect="pulse"><span class="lane-signal"></span></div><div class="cue" data-at="6.3" data-effect="lift"><strong dir="ltr">$1.50</strong><small dir="rtl">אומדן</small></div></div><div class="lane challenger"><b dir="ltr">Leadzilla</b><div class="page-line"><i></i><i></i><i></i></div><div class="cue" data-at="7.44" data-effect="lift"><strong dir="ltr">$0.0078</strong></div></div></div><div class="bench-source" aria-hidden="true"><i></i></div><div class="bench-result"><div class="cue" data-at="9.06" data-effect="digits"><div class="stat"><span dir="ltr" class="number"><i>≈</i><i>2</i><i>0</i><i>0</i><i>×</i></span><small dir="rtl">פער עלות</small></div></div></div><div class="bench-open"><div class="cue" data-at="10.5" data-effect="lift"><span class="badge" dir="rtl">קוד פתוח</span></div></div></div></div></section>
+<section id="stage-engine" class="clip stage" data-chapter="engine" data-start="12.57" data-duration="2.820" data-track-index="1" data-layout-allow-overlap><div class="plate"><div class="art"><div class="flow large-flow"><div class="node ">אתרים</div><div class="wire amber" aria-hidden="true"><i></i></div><div class="node accent">Jev</div><div class="wire lime" aria-hidden="true"><i></i></div><div class="node ">החלטות</div></div><div class="low-verdict"><div class="cue" data-at="13.96" data-effect="stamp"><span class="verdict">✓</span></div></div></div></div></section>
+<section id="stage-run" class="clip stage" data-chapter="run" data-start="15.39" data-duration="11.450" data-track-index="1" data-layout-allow-overlap><div class="plate"><div class="art"><div class="window dash"><div class="window-bar" dir="ltr"><i></i><i></i><i></i><b>Leadzilla</b></div><div class="run-query"><div class="cue" data-at="17.44" data-effect="wipe"><span dir="rtl">משרדי תיווך</span></div><div class="cue" data-at="18.47" data-effect="wipe"><span dir="ltr">Vancouver</span></div></div><div class="run-output"><div class="tile-grid"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="run-metrics"><div class="cue" data-at="19.37" data-effect="lift"><div class="elapsed"><b data-from="0" data-count="60" data-length="1.12">60</b><small dir="rtl">שניות</small></div></div><div class="cue" data-at="20.83" data-effect="lift"><div class="elapsed pink"><b data-from="0" data-count="15" data-length=".94">15</b><small dir="rtl">לידים</small></div></div></div></div></div><div class="run-payoff"><div class="cue" data-at="22.36" data-effect="digits"><div class="stat"><span dir="ltr" class="number"><i>$</i><i>0</i><i>.</i><i>0</i><i>0</i><i>2</i></span><small dir="rtl">עלות בדוגמה</small></div></div></div><div class="contact-detail"><div class="cue" data-at="24.39" data-effect="slide"><b dir="ltr">Northline Realty</b></div><div class="cue" data-at="24.59" data-effect="wipe"><div class="table-row"><span><span dir="rtl">מייל</span></span><span>info@example.com</span></div></div><div class="cue" data-at="25.2" data-effect="wipe"><div class="table-row"><span><span dir="rtl">טלפון</span></span><span>+1 604 555 0100</span></div></div><div class="cue" data-at="25.61" data-effect="wipe"><div class="table-row"><span><span dir="rtl">רשתות</span></span><span>LinkedIn</span></div></div></div></div></div></section>
+<section id="stage-ranking" class="clip stage" data-chapter="ranking" data-start="26.84" data-duration="3.850" data-track-index="1" data-layout-allow-overlap><div class="plate"><div class="art"><div class="rank-list"><div class="record"><b dir="ltr">Northline Realty</b><strong dir="ltr">9.2 / 10</strong></div><div class="record"><b dir="ltr">Harbor Realty</b><strong dir="ltr">6.8 / 10</strong></div><div class="cue" data-at="29.16" data-effect="slide"><span class="badge" dir="rtl">פעיל באזור המבוקש</span></div></div></div></div></section>
+<section id="stage-pricing" class="clip stage proof" data-chapter="pricing" data-start="30.69" data-duration="6.460" data-track-index="1" data-layout-allow-overlap><div class="plate"><div class="art"><div class="price-link">Claude Platform Docs</div><div class="price-table"><i class="row-focus"></i></div><div class="price-path"><div class="cue" data-at="34.1" data-effect="wipe"><div class="node ">עמוד שלם</div><div class="wire amber" aria-hidden="true"><i></i></div><div class="node accent">Claude</div></div></div><div class="price-result"><div class="cue" data-at="35.57" data-effect="digits"><div class="stat"><span dir="ltr" class="number"><i>$</i><i>2</i></span><small dir="rtl">למיליון טוקנים בקלט</small></div></div></div></div></div></section>
+<section id="stage-extract" class="clip stage" data-chapter="extract" data-start="37.15" data-duration="7.170" data-track-index="1" data-layout-allow-overlap><div class="plate"><div class="art"><div class="extract-top flow"><div class="node ">עמוד שלם</div><div class="wire amber" aria-hidden="true"><i></i></div><div class="node accent">Jev</div></div><div class="extract-detail"><div class="cue" data-at="37.37" data-effect="wipe"><div class="window "><div class="window-bar" dir="ltr"><i></i><i></i><i></i><b>Parser</b></div><div class="monocode">extract(page)<br><b>→ email, phone</b></div></div></div></div><div class="extract-question"><div class="cue" data-at="39.93" data-effect="slide"><div class="node question">עסק אמיתי?</div></div><div class="cue" data-at="42.4" data-effect="stamp"><span class="verdict">✓</span></div></div></div></div></section>
+<section id="stage-repositories" class="clip stage proof" data-chapter="repositories" data-start="44.32" data-duration="5.920" data-track-index="1" data-layout-allow-overlap><div class="plate"><div class="art"><div class="repo-surface"></div><div class="repo-key"><div class="cue" data-at="44.4" data-effect="slide"><div class="node chip-name">Scrapling</div></div><div class="cue" data-at="45.15" data-effect="slide"><div class="node chip-name">ScrapeGraphAI</div></div><div class="cue" data-at="45.95" data-effect="slide"><div class="node chip-name">OpenOutreach</div></div></div><div class="repo-total"><div class="cue" data-at="48.7" data-effect="pop"><div class="stat"><strong dir="ltr" data-from="0" data-count="120000" data-length=".82" data-suffix="+">120,000+</strong><small dir="rtl">כוכבים בשלושה מאגרים</small></div></div></div></div></div></section>
+<section id="stage-rerun" class="clip stage" data-chapter="rerun" data-start="50.24" data-duration="8.150" data-track-index="1" data-layout-allow-overlap><div class="plate"><div class="art"><div class="window dash"><div class="window-bar" dir="ltr"><i></i><i></i><i></i><b>Leadzilla · saved search</b></div><div class="settings"><div class="cue" data-at="50.26" data-effect="lift"><span dir="ltr">Vancouver</span></div><div class="cue" data-at="51.19" data-effect="wipe"><span dir="rtl">מעצבי פנים</span></div><div class="cue" data-at="52.44" data-effect="wipe"><span dir="ltr">Montréal</span></div></div><div class="rerun-rows"><div class="cue" data-at="54.28" data-effect="pop"><span class="badge" dir="rtl">מחר</span></div><div class="cue" data-at="54.72" data-effect="slide"><div class="record"><b dir="ltr">Studio Nord</b><strong dir="ltr">✓</strong></div></div><div class="cue" data-at="56.53" data-effect="slide"><div class="record"><b dir="ltr">Maison Ligne</b><strong dir="ltr">+</strong></div></div></div></div></div></div></section>
+<section id="stage-export" class="clip stage" data-chapter="export" data-start="58.39" data-duration="6.170" data-track-index="1" data-layout-allow-overlap><div class="plate"><div class="art"><div class="window export-window"><div class="window-bar" dir="ltr"><i></i><i></i><i></i><b>Google Sheets</b></div><div class="spreadsheet"><div class="table-row"><span>Company</span><span>Channel</span><span>Fit</span></div><div class="cue" data-at="58.86" data-effect="wipe"><div class="table-row"><span>Northline Realty</span><span>Email</span><span>9.2</span></div></div><div class="cue" data-at="59.27" data-effect="wipe"><div class="table-row"><span>Harbor Realty</span><span>Profile</span><span>6.8</span></div></div><div class="cue" data-at="60.08" data-effect="wipe"><div class="table-row"><span>Cedar Homes</span><span>Email</span><span>8.1</span></div></div></div></div><div class="export-destinations"><div class="cue" data-at="61.95" data-effect="slide"><div class="node ">מייל קר</div></div><div class="cue" data-at="63.18" data-effect="slide"><div class="node chip-name">LinkedIn</div></div></div></div></div></section>
+<section id="stage-install" class="clip stage" data-chapter="install" data-start="64.56" data-duration="3.950" data-track-index="1" data-layout-allow-overlap><div class="plate"><div class="art"><div class="window terminal"><div class="window-bar" dir="ltr"><i></i><i></i><i></i><b>Claude Code</b></div><div class="monocode"><span class="prompt">&gt;</span><div class="cue" data-at="65.61" data-effect="wipe"><b dir="ltr">Install Leadzilla</b></div><div class="cue" data-at="67.15" data-effect="slide"><span dir="ltr">✓ Set up project</span></div></div></div><div class="terminal-badge"><div class="cue" data-at="64.77" data-effect="pop"><span class="badge" dir="rtl">קוד חינמי</span></div></div></div></div></section>
+<section id="stage-signoff" class="clip stage" data-chapter="signoff" data-start="68.51" data-duration="6.160" data-track-index="1" data-layout-allow-overlap><div class="plate"><div class="art"><div class="sign-flow flow"><div class="node accent">AI</div><div class="wire lime" aria-hidden="true"><i></i></div><div class="sign-branches"><div class="cue" data-at="69.18" data-effect="lift"><div class="node ">אווטאר</div></div><div class="cue" data-at="71.51" data-effect="slide"><div class="node ">סוכנים</div></div><div class="cue" data-at="73.24" data-effect="slide"><div class="node ">סדנאות</div></div></div></div></div></div></section>
+<section id="stage-close" class="clip stage" data-chapter="close" data-start="74.67" data-duration="3.530" data-track-index="1" data-layout-allow-overlap><div class="plate"><div class="art"><div class="closing-fold"><div class="comment"><div class="cue" data-at="75.24" data-effect="wipe"><b dir="rtl">ליד</b></div><span class="send" aria-hidden="true">↗</span></div><div class="cue" data-at="75.92" data-effect="slide"><div class="resource"><i></i><strong dir="rtl">המאמר המלא</strong></div></div></div></div></div></section>
+<video id="presenter" class="clip avatar" src="processed/avatar_keyed.webm" data-start="0" data-duration="78.2" data-track-index="2" data-layout-allow-overlap muted playsinline></video>
+<audio id="dialogue" class="clip" src="processed/dialogue.wav" data-start="0" data-duration="78.2" data-track-index="3" data-volume="1"></audio>
+<div id="caption-0" class="clip caption" dir="rtl" data-track-kind="captions" data-start="0.070" data-duration="1.310" data-track-index="4"><div class="caption-pill" dir="rtl" style="font-size:44px"><span class="caption-word" dir="ltr" data-on="0.07" data-off="0.51">Claude</span><span class="caption-word" dir="rtl" data-on="0.52" data-off="0.93">שלכם</span><span class="caption-word" dir="rtl" data-on="0.93" data-off="1.34">משלם</span></div></div>
+<div id="caption-1" class="clip caption" dir="rtl" data-track-kind="captions" data-start="1.380" data-duration="1.220" data-track-index="4"><div class="caption-pill" dir="rtl" style="font-size:46px"><span class="caption-word" dir="rtl" data-on="1.38" data-off="1.55">על</span><span class="caption-word" dir="rtl" data-on="1.55" data-off="1.74">כל</span><span class="caption-word" dir="rtl" data-on="1.85" data-off="2.12">עמוד</span><span class="caption-word" dir="rtl" data-on="2.18" data-off="2.6">שהוא</span></div></div>
+<div id="caption-2" class="clip caption" dir="rtl" data-track-kind="captions" data-start="2.600" data-duration="1.390" data-track-index="4"><div class="caption-pill" dir="rtl" style="font-size:46px"><span class="caption-word" dir="rtl" data-on="2.6" data-off="3.02">קורא</span><span class="caption-word" dir="rtl" data-on="3.02" data-off="3.5">כשהוא</span><span class="caption-word" dir="rtl" data-on="3.64" data-off="3.94">מחפש</span></div></div>
+<div id="caption-3" class="clip caption" dir="rtl" data-track-kind="captions" data-start="3.990" data-duration="2.390" data-track-index="4"><div class="caption-pill" dir="rtl" style="font-size:46px"><span class="caption-word" dir="rtl" data-on="3.99" data-off="4.26">לכם</span><span class="caption-word" dir="rtl" data-on="4.26" data-off="5.0">לידים</span><span class="caption-word" dir="rtl" data-on="5.0" data-off="6.07">ויש</span><span class="caption-word" dir="rtl" data-on="6.16" data-off="6.38">כלי</span></div></div>
+<div id="caption-4" class="clip caption" dir="rtl" data-track-kind="captions" data-start="6.380" data-duration="0.950" data-track-index="4"><div class="caption-pill" dir="rtl" style="font-size:46px"><span class="caption-word" dir="rtl" data-on="6.38" data-off="6.74">שטוען</span><span class="caption-word" dir="rtl" data-on="6.74" data-off="7.04">שהוא</span><span class="caption-word" dir="rtl" data-on="7.04" data-off="7.24">מביא</span></div></div>
+<div id="caption-5" class="clip caption" dir="rtl" data-track-kind="captions" data-start="7.330" data-duration="1.060" data-track-index="4"><div class="caption-pill" dir="rtl" style="font-size:46px"><span class="caption-word" dir="rtl" data-on="7.33" data-off="7.68">אותם</span><span class="caption-word" dir="rtl" data-on="7.68" data-off="8.0">לידים</span><span class="caption-word" dir="rtl" data-on="8.0" data-off="8.3">בעלות</span></div></div>
+<div id="caption-6" class="clip caption" dir="rtl" data-track-kind="captions" data-start="8.390" data-duration="1.420" data-track-index="4"><div class="caption-pill" dir="rtl" style="font-size:46px"><span class="caption-word" dir="rtl" data-on="8.39" data-off="8.85">נמוכה</span><span class="caption-word" dir="rtl" data-on="9.06" data-off="9.2">פי</span><span class="caption-word" dir="rtl" data-on="9.2" data-off="9.7">מאתיים</span></div></div>
+<div id="caption-7" class="clip caption" dir="rtl" data-track-kind="captions" data-start="9.870" data-duration="1.520" data-track-index="4"><div class="caption-pill" dir="rtl" style="font-size:46px"><span class="caption-word" dir="rtl" data-on="9.87" data-off="10.44">קוראים</span><span class="caption-word" dir="rtl" data-on="10.44" data-off="10.5">לו</span><span class="caption-word" dir="ltr" data-on="10.5" data-off="11.28">Leadzilla</span></div></div>
+<div id="caption-8" class="clip caption" dir="rtl" data-track-kind="captions" data-start="11.400" data-duration="1.660" data-track-index="4"><div class="caption-pill" dir="rtl" style="font-size:46px"><span class="caption-word" dir="rtl" data-on="11.4" data-off="11.81">בקוד</span><span class="caption-word" dir="rtl" data-on="11.94" data-off="12.33">פתוח</span><span class="caption-word" dir="rtl" data-on="12.57" data-off="12.98">ומודל</span></div></div>
+<div id="caption-9" class="clip caption" dir="rtl" data-track-kind="captions" data-start="13.060" data-duration="1.010" data-track-index="4"><div class="caption-pill" dir="rtl" style="font-size:46px"><span class="caption-word" dir="rtl" data-on="13.06" data-off="13.3">קטן</span><span class="caption-word" dir="rtl" data-on="13.3" data-off="13.75">מקבל</span><span class="caption-word" dir="rtl" data-on="13.76" data-off="13.92">בו</span><span class="caption-word" dir="rtl" data-on="13.92" data-off="13.959999999999999">את</span></div></div>
+<div id="caption-10" class="clip caption" dir="rtl" data-track-kind="captions" data-start="14.150" data-duration="0.780" data-track-index="4"><div class="caption-pill" dir="rtl" style="font-size:46px"><span class="caption-word" dir="rtl" data-on="14.15" data-off="14.28">כל</span><span class="caption-word" dir="rtl" data-on="14.28" data-off="14.82">ההחלטות</span></div></div>
+<div id="caption-11" class="clip caption" dir="rtl" data-track-kind="captions" data-start="15.390" data-duration="1.580" data-track-index="4"><div class="caption-pill" dir="rtl" style="font-size:45px"><span class="caption-word" dir="rtl" data-on="15.39" data-off="15.94">כותבים</span><span class="caption-word" dir="rtl" data-on="15.94" data-off="16.15">לו</span><span class="caption-word" dir="rtl" data-on="16.15" data-off="16.56">תחום</span><span class="caption-word" dir="rtl" data-on="16.56" data-off="16.97">ועיר</span></div></div>
+<div id="caption-12" class="clip caption" dir="rtl" data-track-kind="captions" data-start="16.970" data-duration="1.490" data-track-index="4"><div class="caption-pill" dir="rtl" style="font-size:46px"><span class="caption-word" dir="rtl" data-on="16.97" data-off="17.31">למשל</span><span class="caption-word" dir="rtl" data-on="17.44" data-off="17.91">משרדי</span><span class="caption-word" dir="rtl" data-on="17.91" data-off="18.35">טיווך</span></div></div>
+<div id="caption-13" class="clip caption" dir="rtl" data-track-kind="captions" data-start="18.470" data-duration="1.670" data-track-index="4"><div class="caption-pill" dir="rtl" style="font-size:45px"><span class="caption-word" dir="rtl" data-on="18.47" data-off="19.15">בוונקובר</span><span class="caption-word" dir="rtl" data-on="19.15" data-off="19.68">ואחרי</span><span class="caption-word" dir="rtl" data-on="19.68" data-off="20.09">בערך</span></div></div>
+<div id="caption-14" class="clip caption" dir="rtl" data-track-kind="captions" data-start="20.140" data-duration="1.390" data-track-index="4"><div class="caption-pill" dir="rtl" style="font-size:46px"><span class="caption-word" dir="rtl" data-on="20.14" data-off="20.35">דקה</span><span class="caption-word" dir="rtl" data-on="20.5" data-off="21.02">יוצאים</span><span class="caption-word" dir="rtl" data-on="21.02" data-off="21.53">חמישה</span></div></div>
+<div id="caption-15" class="clip caption" dir="rtl" data-track-kind="captions" data-start="21.530" data-duration="0.830" data-track-index="4"><div class="caption-pill" dir="rtl" style="font-size:46px"><span class="caption-word" dir="rtl" data-on="21.53" data-off="21.84">עשר</span><span class="caption-word" dir="rtl" data-on="21.84" data-off="22.36">לידים</span></div></div>
+<div id="caption-16" class="clip caption" dir="rtl" data-track-kind="captions" data-start="22.360" data-duration="1.400" data-track-index="4"><div class="caption-pill" dir="rtl" style="font-size:46px"><span class="caption-word" dir="rtl" data-on="22.36" data-off="23.09">בחמישית</span><span class="caption-word" dir="rtl" data-on="23.09" data-off="23.3">של</span><span class="caption-word" dir="rtl" data-on="23.3" data-off="23.76">סנט.</span></div></div>
+<div id="caption-17" class="clip caption" dir="rtl" data-track-kind="captions" data-start="23.760" data-duration="1.380" data-track-index="4"><div class="caption-pill" dir="rtl" style="font-size:46px"><span class="caption-word" dir="rtl" data-on="23.76" data-off="24.07">לכל</span><span class="caption-word" dir="rtl" data-on="24.07" data-off="24.17">ליד</span><span class="caption-word" dir="rtl" data-on="24.39" data-off="24.59">יש</span><span class="caption-word" dir="rtl" data-on="24.59" data-off="25.03">מייל,</span></div></div>
+<div id="caption-18" class="clip caption" dir="rtl" data-track-kind="captions" data-start="25.200" data-duration="2.220" data-track-index="4"><div class="caption-pill" dir="rtl" style="font-size:46px"><span class="caption-word" dir="rtl" data-on="25.2" data-off="25.61">טלפון</span><span class="caption-word" dir="rtl" data-on="25.61" data-off="26.84">ורשתות</span><span class="caption-word" dir="rtl" data-on="26.84" data-off="27.31">וציון</span></div></div>
+<div id="caption-19" class="clip caption" dir="rtl" data-track-kind="captions" data-start="27.430" data-duration="0.810" data-track-index="4"><div class="caption-pill" dir="rtl" style="font-size:46px"><span class="caption-word" dir="rtl" data-on="27.43" data-off="27.64">לפי</span><span class="caption-word" dir="rtl" data-on="27.64" data-off="27.68">מה</span><span class="caption-word" dir="rtl" data-on="27.89" data-off="28.24">שאתם</span></div></div>
+<div id="caption-20" class="clip caption" dir="rtl" data-track-kind="captions" data-start="28.240" data-duration="1.260" data-track-index="4"><div class="caption-pill" dir="rtl" style="font-size:46px"><span class="caption-word" dir="rtl" data-on="28.24" data-off="28.88">אוכרים</span><span class="caption-word" dir="rtl" data-on="28.92" data-off="29.16">והוא</span><span class="caption-word" dir="rtl" data-on="29.16" data-off="29.5">מסביר</span></div></div>
+<div id="caption-21" class="clip caption" dir="rtl" data-track-kind="captions" data-start="29.500" data-duration="1.130" data-track-index="4"><div class="caption-pill" dir="rtl" style="font-size:46px"><span class="caption-word" dir="rtl" data-on="29.5" data-off="29.65">למה</span><span class="caption-word" dir="rtl" data-on="29.65" data-off="29.72">הוא</span><span class="caption-word" dir="rtl" data-on="29.83" data-off="30.52">ברשימה.</span></div></div>
+<div id="caption-22" class="clip caption" dir="rtl" data-track-kind="captions" data-start="30.690" data-duration="1.050" data-track-index="4"><div class="caption-pill" dir="rtl" style="font-size:46px"><span class="caption-word" dir="rtl" data-on="30.69" data-off="30.94">למה</span><span class="caption-word" dir="rtl" data-on="30.94" data-off="31.13">זה</span><span class="caption-word" dir="rtl" data-on="31.24" data-off="31.54">כל</span><span class="caption-word" dir="rtl" data-on="31.54" data-off="31.74">כך</span></div></div>
+<div id="caption-23" class="clip caption" dir="rtl" data-track-kind="captions" data-start="31.740" data-duration="1.880" data-track-index="4"><div class="caption-pill" dir="rtl" style="font-size:46px"><span class="caption-word" dir="rtl" data-on="31.74" data-off="32.12">זול?</span><span class="caption-word" dir="rtl" data-on="32.75" data-off="33.06">כלים</span><span class="caption-word" dir="rtl" data-on="33.06" data-off="33.62">רגילים</span></div></div>
+<div id="caption-24" class="clip caption" dir="rtl" data-track-kind="captions" data-start="33.620" data-duration="1.160" data-track-index="4"><div class="caption-pill" dir="rtl" style="font-size:46px"><span class="caption-word" dir="rtl" data-on="33.62" data-off="34.08">שולחים</span><span class="caption-word" dir="rtl" data-on="34.1" data-off="34.42">עמוד</span><span class="caption-word" dir="rtl" data-on="34.53" data-off="34.67">שלם</span></div></div>
+<div id="caption-25" class="clip caption" dir="rtl" data-track-kind="captions" data-start="34.800" data-duration="0.770" data-track-index="4"><div class="caption-pill" dir="rtl" style="font-size:46px"><span class="caption-word" dir="rtl" data-on="34.8" data-off="35.2">למודל</span><span class="caption-word" dir="rtl" data-on="35.2" data-off="35.57">גדול</span></div></div>
+<div id="caption-26" class="clip caption" dir="rtl" data-track-kind="captions" data-start="35.570" data-duration="1.040" data-track-index="4"><div class="caption-pill" dir="rtl" style="font-size:46px"><span class="caption-word" dir="rtl" data-on="35.57" data-off="36.17">ומשלמים</span><span class="caption-word" dir="rtl" data-on="36.32" data-off="36.42">על</span><span class="caption-word" dir="rtl" data-on="36.42" data-off="36.59">כל</span></div></div>
+<div id="caption-27" class="clip caption" dir="rtl" data-track-kind="captions" data-start="36.610" data-duration="1.070" data-track-index="4"><div class="caption-pill" dir="rtl" style="font-size:46px"><span class="caption-word" dir="rtl" data-on="36.61" data-off="37.07">מילה.</span><span class="caption-word" dir="rtl" data-on="37.15" data-off="37.4">כאן</span><span class="caption-word" dir="rtl" data-on="37.4" data-off="37.68">קוד</span></div></div>
+<div id="caption-28" class="clip caption" dir="rtl" data-track-kind="captions" data-start="37.680" data-duration="0.930" data-track-index="4"><div class="caption-pill" dir="rtl" style="font-size:46px"><span class="caption-word" dir="rtl" data-on="37.68" data-off="38.05">פשוט</span><span class="caption-word" dir="rtl" data-on="38.05" data-off="38.42">שולף</span><span class="caption-word" dir="rtl" data-on="38.42" data-off="38.61">את</span></div></div>
+<div id="caption-29" class="clip caption" dir="rtl" data-track-kind="captions" data-start="38.610" data-duration="1.320" data-track-index="4"><div class="caption-pill" dir="rtl" style="font-size:46px"><span class="caption-word" dir="rtl" data-on="38.61" data-off="39.18">הפרטים</span><span class="caption-word" dir="rtl" data-on="39.18" data-off="39.74">והמודל</span><span class="caption-word" dir="rtl" data-on="39.74" data-off="39.92">רק</span></div></div>
+<div id="caption-30" class="clip caption" dir="rtl" data-track-kind="captions" data-start="39.930" data-duration="1.040" data-track-index="4"><div class="caption-pill" dir="rtl" style="font-size:46px"><span class="caption-word" dir="rtl" data-on="39.93" data-off="40.31">עונה</span><span class="caption-word" dir="rtl" data-on="40.31" data-off="40.48">על</span><span class="caption-word" dir="rtl" data-on="40.54" data-off="40.97">שאלות</span></div></div>
+<div id="caption-31" class="clip caption" dir="rtl" data-track-kind="captions" data-start="40.970" data-duration="1.520" data-track-index="4"><div class="caption-pill" dir="rtl" style="font-size:46px"><span class="caption-word" dir="rtl" data-on="40.97" data-off="41.43">קצרות</span><span class="caption-word" dir="rtl" data-on="41.43" data-off="42.28">כמו</span><span class="caption-word" dir="rtl" data-on="42.28" data-off="42.38">&quot;זה</span></div></div>
+<div id="caption-32" class="clip caption" dir="rtl" data-track-kind="captions" data-start="42.730" data-duration="1.030" data-track-index="4"><div class="caption-pill" dir="rtl" style="font-size:46px"><span class="caption-word" dir="rtl" data-on="42.73" data-off="42.85">באמת</span><span class="caption-word" dir="rtl" data-on="42.87" data-off="43.22">משרד</span><span class="caption-word" dir="rtl" data-on="43.22" data-off="43.76">טיווך?&quot;</span></div></div>
+<div id="caption-33" class="clip caption" dir="rtl" data-track-kind="captions" data-start="43.760" data-duration="1.030" data-track-index="4"><div class="caption-pill" dir="rtl" style="font-size:46px"><span class="caption-word" dir="rtl" data-on="43.76" data-off="44.13">הוא</span><span class="caption-word" dir="rtl" data-on="44.16" data-off="44.32">נבנה</span><span class="caption-word" dir="rtl" data-on="44.32" data-off="44.79">שלושה</span></div></div>
+<div id="caption-34" class="clip caption" dir="rtl" data-track-kind="captions" data-start="44.790" data-duration="1.640" data-track-index="4"><div class="caption-pill" dir="rtl" style="font-size:45px"><span class="caption-word" dir="rtl" data-on="44.79" data-off="45.01">כלי</span><span class="caption-word" dir="rtl" data-on="45.07" data-off="45.49">לידים</span><span class="caption-word" dir="rtl" data-on="45.55" data-off="46.43">פופולריים</span></div></div>
+<div id="caption-35" class="clip caption" dir="rtl" data-track-kind="captions" data-start="46.430" data-duration="1.180" data-track-index="4"><div class="caption-pill" dir="rtl" style="font-size:46px"><span class="caption-word" dir="rtl" data-on="46.43" data-off="46.92">בקוד</span><span class="caption-word" dir="rtl" data-on="46.92" data-off="47.44">פתוח</span><span class="caption-word" dir="rtl" data-on="47.44" data-off="47.5">עם</span></div></div>
+<div id="caption-36" class="clip caption" dir="rtl" data-track-kind="captions" data-start="48.040" data-duration="0.730" data-track-index="4"><div class="caption-pill" dir="rtl" style="font-size:46px"><span class="caption-word" dir="rtl" data-on="48.04" data-off="48.08">יותר</span><span class="caption-word" dir="rtl" data-on="48.06" data-off="48.28">ממאה</span><span class="caption-word" dir="rtl" data-on="48.28" data-off="48.77">ועשרים</span></div></div>
+<div id="caption-37" class="clip caption" dir="rtl" data-track-kind="captions" data-start="48.770" data-duration="0.810" data-track-index="4"><div class="caption-pill" dir="rtl" style="font-size:46px"><span class="caption-word" dir="rtl" data-on="48.77" data-off="48.96">אלף</span><span class="caption-word" dir="rtl" data-on="49.03" data-off="49.47">כוכבים</span></div></div>
+<div id="caption-38" class="clip caption" dir="rtl" data-track-kind="captions" data-start="49.600" data-duration="1.500" data-track-index="4"><div class="caption-pill" dir="rtl" style="font-size:46px"><span class="caption-word" dir="rtl" data-on="49.6" data-off="50.24">בגיטהאב.</span><span class="caption-word" dir="rtl" data-on="50.24" data-off="51.04">מכוונים</span></div></div>
+<div id="caption-39" class="clip caption" dir="rtl" data-track-kind="captions" data-start="51.100" data-duration="1.340" data-track-index="4"><div class="caption-pill" dir="rtl" style="font-size:46px"><span class="caption-word" dir="rtl" data-on="51.1" data-off="51.19">אותו</span><span class="caption-word" dir="rtl" data-on="51.19" data-off="51.7">לתחום</span><span class="caption-word" dir="rtl" data-on="51.7" data-off="52.02">אחר</span><span class="caption-word" dir="rtl" data-on="52.2" data-off="52.44">או</span></div></div>
+<div id="caption-40" class="clip caption" dir="rtl" data-track-kind="captions" data-start="52.440" data-duration="1.480" data-track-index="4"><div class="caption-pill" dir="rtl" style="font-size:46px"><span class="caption-word" dir="rtl" data-on="52.44" data-off="52.75">לעיר</span><span class="caption-word" dir="rtl" data-on="52.75" data-off="53.2">אחרת,</span><span class="caption-word" dir="rtl" data-on="53.2" data-off="53.92">מריצים</span></div></div>
+<div id="caption-41" class="clip caption" dir="rtl" data-track-kind="captions" data-start="53.920" data-duration="1.510" data-track-index="4"><div class="caption-pill" dir="rtl" style="font-size:46px"><span class="caption-word" dir="rtl" data-on="53.92" data-off="54.28">שוב</span><span class="caption-word" dir="rtl" data-on="54.28" data-off="54.61">מחר</span><span class="caption-word" dir="rtl" data-on="54.87" data-off="55.06">והוא</span><span class="caption-word" dir="rtl" data-on="55.06" data-off="55.41">מדלג</span></div></div>
+<div id="caption-42" class="clip caption" dir="rtl" data-track-kind="captions" data-start="55.430" data-duration="1.100" data-track-index="4"><div class="caption-pill" dir="rtl" style="font-size:46px"><span class="caption-word" dir="rtl" data-on="55.43" data-off="55.59">על</span><span class="caption-word" dir="rtl" data-on="55.63" data-off="55.79">מי</span><span class="caption-word" dir="rtl" data-on="55.79" data-off="56.17">שכבר</span><span class="caption-word" dir="rtl" data-on="56.17" data-off="56.45">בדק</span></div></div>
+<div id="caption-43" class="clip caption" dir="rtl" data-track-kind="captions" data-start="56.530" data-duration="1.260" data-track-index="4"><div class="caption-pill" dir="rtl" style="font-size:46px"><span class="caption-word" dir="rtl" data-on="56.53" data-off="56.91">ומביא</span><span class="caption-word" dir="rtl" data-on="56.91" data-off="57.04">רק</span><span class="caption-word" dir="rtl" data-on="57.11" data-off="57.68">חדשים.</span></div></div>
+<div id="caption-44" class="clip caption" dir="rtl" data-track-kind="captions" data-start="58.390" data-duration="0.830" data-track-index="4"><div class="caption-pill" dir="rtl" style="font-size:46px"><span class="caption-word" dir="rtl" data-on="58.39" data-off="58.68">בסוף</span><span class="caption-word" dir="rtl" data-on="58.68" data-off="59.22">מקבלים</span></div></div>
+<div id="caption-45" class="clip caption" dir="rtl" data-track-kind="captions" data-start="59.220" data-duration="0.950" data-track-index="4"><div class="caption-pill" dir="rtl" style="font-size:46px"><span class="caption-word" dir="rtl" data-on="59.22" data-off="59.66">רשימה</span><span class="caption-word" dir="rtl" data-on="59.68" data-off="60.06">מוכנה</span></div></div>
+<div id="caption-46" class="clip caption" dir="rtl" data-track-kind="captions" data-start="60.170" data-duration="1.290" data-track-index="4"><div class="caption-pill" dir="rtl" style="font-size:46px"><span class="caption-word" dir="rtl" data-on="60.17" data-off="60.69">לגיליון</span><span class="caption-word" dir="rtl" data-on="60.78" data-off="60.92">של</span><span class="caption-word" dir="rtl" data-on="60.92" data-off="61.28">גוגל</span><span class="caption-word" dir="rtl" data-on="61.28" data-off="61.35">או</span></div></div>
+<div id="caption-47" class="clip caption" dir="rtl" data-track-kind="captions" data-start="61.470" data-duration="1.070" data-track-index="4"><div class="caption-pill" dir="rtl" style="font-size:46px"><span class="caption-word" dir="rtl" data-on="61.47" data-off="61.81">לכלי</span><span class="caption-word" dir="rtl" data-on="61.81" data-off="62.0">של</span><span class="caption-word" dir="rtl" data-on="62.0" data-off="62.54">מיילים</span></div></div>
+<div id="caption-48" class="clip caption" dir="rtl" data-track-kind="captions" data-start="62.540" data-duration="1.530" data-track-index="4"><div class="caption-pill" dir="rtl" style="font-size:46px"><span class="caption-word" dir="rtl" data-on="62.54" data-off="62.99">קרים,</span><span class="caption-word" dir="rtl" data-on="62.99" data-off="63.35">כולל</span><span class="caption-word" dir="rtl" data-on="63.35" data-off="64.07">הלינקדין</span></div></div>
+<div id="caption-49" class="clip caption" dir="rtl" data-track-kind="captions" data-start="64.070" data-duration="1.580" data-track-index="4"><div class="caption-pill" dir="rtl" style="font-size:46px"><span class="caption-word" dir="rtl" data-on="64.07" data-off="64.56">שלהם.</span><span class="caption-word" dir="rtl" data-on="64.56" data-off="65.02">הקוד</span><span class="caption-word" dir="rtl" data-on="65.02" data-off="65.56">חינמי</span></div></div>
+<div id="caption-50" class="clip caption" dir="rtl" data-track-kind="captions" data-start="65.650" data-duration="1.060" data-track-index="4"><div class="caption-pill" dir="rtl" style="font-size:46px"><span class="caption-word" dir="rtl" data-on="65.65" data-off="66.12">ו<span dir="ltr">Claude</span></span><span class="caption-word" dir="rtl" data-on="66.14" data-off="66.62">ידריך</span></div></div>
+<div id="caption-51" class="clip caption" dir="rtl" data-track-kind="captions" data-start="66.710" data-duration="1.800" data-track-index="4"><div class="caption-pill" dir="rtl" style="font-size:46px"><span class="caption-word" dir="rtl" data-on="66.71" data-off="67.15">אתכם</span><span class="caption-word" dir="rtl" data-on="67.15" data-off="67.49">בכל</span><span class="caption-word" dir="rtl" data-on="67.49" data-off="68.43">ההתקנה,</span></div></div>
+<div id="caption-52" class="clip caption" dir="rtl" data-track-kind="captions" data-start="68.510" data-duration="1.300" data-track-index="4"><div class="caption-pill" dir="rtl" style="font-size:46px"><span class="caption-word" dir="rtl" data-on="68.51" data-off="68.76">אגב</span><span class="caption-word" dir="rtl" data-on="68.76" data-off="69.02">אני</span><span class="caption-word" dir="rtl" data-on="69.18" data-off="69.53">אווטאר</span><span class="caption-word" dir="ltr" data-on="69.53" data-off="69.81">AI</span></div></div>
+<div id="caption-53" class="clip caption" dir="rtl" data-track-kind="captions" data-start="69.810" data-duration="0.990" data-track-index="4"><div class="caption-pill" dir="rtl" style="font-size:46px"><span class="caption-word" dir="rtl" data-on="69.81" data-off="69.97">של</span><span class="caption-word" dir="rtl" data-on="70.03" data-off="70.32">אלעד</span><span class="caption-word" dir="rtl" data-on="70.43" data-off="70.69">עמרני</span></div></div>
+<div id="caption-54" class="clip caption" dir="rtl" data-track-kind="captions" data-start="70.950" data-duration="1.410" data-track-index="4"><div class="caption-pill" dir="rtl" style="font-size:46px"><span class="caption-word" dir="rtl" data-on="70.95" data-off="71.43">שמפתח</span><span class="caption-word" dir="rtl" data-on="71.51" data-off="72.25">סוכני</span></div></div>
+<div id="caption-55" class="clip caption" dir="rtl" data-track-kind="captions" data-start="72.470" data-duration="1.230" data-track-index="4"><div class="caption-pill" dir="rtl" style="font-size:46px"><span class="caption-word" dir="rtl" data-on="72.47" data-off="72.91">לחברות</span><span class="caption-word" dir="rtl" data-on="73.02" data-off="73.66">ומעביר</span></div></div>
+<div id="caption-56" class="clip caption" dir="rtl" data-track-kind="captions" data-start="73.700" data-duration="1.830" data-track-index="4"><div class="caption-pill" dir="rtl" style="font-size:46px"><span class="caption-word" dir="rtl" data-on="73.7" data-off="74.6">סדנאות.</span><span class="caption-word" dir="rtl" data-on="74.67" data-off="75.11">תגיבו</span><span class="caption-word" dir="rtl" data-on="75.24" data-off="75.5">ליד</span></div></div>
+<div id="caption-57" class="clip caption" dir="rtl" data-track-kind="captions" data-start="75.530" data-duration="1.410" data-track-index="4"><div class="caption-pill" dir="rtl" style="font-size:46px"><span class="caption-word" dir="rtl" data-on="75.53" data-off="75.97">ואשלח</span><span class="caption-word" dir="rtl" data-on="76.07" data-off="76.35">לכם</span><span class="caption-word" dir="rtl" data-on="76.44" data-off="76.94">בפרטי</span></div></div>
+<div id="caption-58" class="clip caption" dir="rtl" data-track-kind="captions" data-start="76.940" data-duration="1.260" data-track-index="4"><div class="caption-pill" dir="rtl" style="font-size:46px"><span class="caption-word" dir="rtl" data-on="76.94" data-off="77.16">את</span><span class="caption-word" dir="rtl" data-on="77.16" data-off="77.71">המאמר</span><span class="caption-word" dir="rtl" data-on="77.84" data-off="78.2">המלא.</span></div></div>
+<audio id="sfx" class="clip" src="assets/sfx/cues.wav" data-start="0" data-duration="78.2" data-track-index="5" data-volume="0.1"></audio>
+</main><script>(() => {
+  const timeline = gsap.timeline({paused: true});
+  const duration = 78.2;
+  const find = (selector, element = document) => Array.from(element.querySelectorAll(selector));
+  const reveal = {
+    lift: [{y: 18}, {y: 0}, .29, "power3.out"],
+    slide: [{x: 34}, {x: 0}, .27, "power3.out"],
+    wipe: [{clipPath: "inset(0 100% 0 0)"}, {clipPath: "inset(0 0 0 0)"}, .36, "power2.out"],
+    pop: [{scale: .81}, {scale: 1}, .34, "back.out(1.42)"],
+    stamp: [{scale: 1.47, rotation: -19}, {scale: 1, rotation: 0}, .28, "back.out(1.52)"],
+    digits: [{y: 9, scale: .96}, {y: 0, scale: 1}, .30, "power3.out"],
+    pulse: [{scaleX: .1}, {scaleX: 1}, .25, "power2.out"]
+  };
+  timeline.to(".ground-grid", {x: 34, y: 49, duration, ease: "none"}, 0);
+  for (const chapter of find(".stage")) {
+    const art = find(".art", chapter);
+    const start = Number(chapter.dataset.start);
+    if (!["pricing", "repositories", "close"].includes(chapter.dataset.chapter)) {
+      timeline.fromTo(art, {opacity: start ? .58 : 1, scale: .986}, {
+        opacity: 1, scale: 1, duration: .22, ease: "power2.out"
+      }, start);
+    }
+    for (const cue of find(".cue", chapter)) {
+      const time = Number(cue.dataset.at);
+      const [from, to, span, ease] = reveal[cue.dataset.effect];
+      timeline.fromTo(cue, {opacity: 0, ...from}, {opacity: 1, ...to, duration: span, ease}, time);
+      if (cue.dataset.effect === "digits") {
+        // Registry number-pop-in adapted to the display figures.
+        timeline.fromTo(find(".number i", cue), {y: 20, scale: .84, opacity: 0}, {
+          y: 0, scale: 1, opacity: 1, duration: .34, stagger: .031, ease: "back.out(1.55)"
+        }, time + .04);
+      }
+    }
+    for (const counter of find("[data-count]", chapter)) {
+      const state = {value: Number(counter.dataset.from)};
+      const first = Number(counter.closest(".cue").dataset.at);
+      const suffix = counter.dataset.suffix || "";
+      const update = () => {
+        counter.textContent = Math.round(state.value).toLocaleString("en-US") + suffix;
+      };
+      timeline.fromTo(state, {value: state.value}, {
+        value: Number(counter.dataset.count), duration: Number(counter.dataset.length),
+        ease: "power2.out", onUpdate: update
+      }, first);
+    }
+  }
+
+  timeline.fromTo(".benches .page-line i", {x: -24, y: 16, opacity: .25}, {
+    x: 0, y: 0, opacity: 1, duration: .29, stagger: .066, ease: "power3.out"
+  }, .14);
+  timeline.fromTo(".benches .page-line i", {y: 0}, {
+    y: -11, duration: .24, stagger: .09, yoyo: true, repeat: 1, ease: "sine.inOut"
+  }, 3.65);
+  timeline.to(".lane-signal", {opacity: 0, duration: .18}, 4.28);
+  timeline.fromTo(".bench-source", {opacity: 0, y: 18}, {
+    opacity: 1, y: 0, duration: .25, ease: "power3.out"
+  }, 6.28);
+  timeline.fromTo(".bench-source i", {scaleX: .04, opacity: 0}, {
+    scaleX: 1, opacity: 1, duration: .39, ease: "power2.out"
+  }, 7.14);
+  timeline.to(".bench-source", {y: -9, opacity: 0, duration: .20, ease: "power2.in"}, 8.84);
+  timeline.fromTo(".challenger", {borderColor: "#b174d4"}, {
+    borderColor: "#ff9bd7", boxShadow: "0 0 38px #e11d8f68", duration: .38, ease: "power2.out"
+  }, 8.39);
+  timeline.to(".benches", {opacity: .7, duration: .42}, 10.45);
+  timeline.fromTo(".large-flow .wire", {scaleX: .05}, {
+    scaleX: 1, duration: .34, stagger: .39, ease: "power3.out"
+  }, 12.7);
+  timeline.fromTo(".large-flow .wire i", {x: 0}, {x: 93, duration: .44, stagger: .4}, 13.42);
+
+  timeline.fromTo(".tile-grid i", {opacity: .32, scale: .96}, {
+    opacity: .68, scale: 1, duration: .21, stagger: .067, ease: "sine.inOut"
+  }, 19.58);
+  timeline.to(".tile-grid i", {
+    backgroundColor: "#8a326e", borderColor: "#f16ac0", opacity: 1, duration: .22, stagger: .067
+  }, 20.74);
+  timeline.set(".contact-detail", {opacity: 0}, 15.39);
+  timeline.to("#stage-run .dash, .run-payoff", {opacity: .12, duration: .21}, 24.15);
+  timeline.fromTo(".contact-detail", {opacity: 0, x: -14}, {
+    opacity: 1, x: 0, duration: .22, ease: "power2.out"
+  }, 24.34);
+  timeline.fromTo(".rank-list .record strong", {opacity: 0, x: -12}, {
+    opacity: 1, x: 0, duration: .27, stagger: .25, ease: "power3.out"
+  }, 27.03);
+  timeline.to(".rank-list .record:first-child", {borderColor: "#f86bbb", duration: .29}, 28.93);
+
+  timeline.fromTo(".price-table", {opacity: .32, scale: .98}, {
+    opacity: .68, scale: 1, duration: .32, ease: "power2.out"
+  }, 30.69);
+  timeline.fromTo(".row-focus", {opacity: 0, scaleX: .06}, {
+    opacity: 1, scaleX: 1, duration: .37, ease: "power3.out"
+  }, 33.62);
+  timeline.to(".price-table", {opacity: .34, scale: 1.035, duration: .38, ease: "power2.out"}, 35.13);
+  timeline.to(".extract-top .wire", {backgroundColor: "#d1f88b", duration: .33}, 38.25);
+  timeline.fromTo(".extract-top .wire i", {x: 0, opacity: .2}, {
+    x: 268, opacity: 1, duration: .79, ease: "power2.out"
+  }, 38.37);
+  timeline.to(".repo-surface", {opacity: .35, duration: .27, ease: "power2.out"}, 47.44);
+  timeline.to(".repo-key", {scale: .88, y: -12, duration: .3, ease: "power2.out"}, 48.39);
+
+  timeline.to(".settings .cue:first-child", {opacity: .5, duration: .25}, 52.39);
+  timeline.to(".rerun-rows .cue:nth-child(2) .record", {opacity: .53, duration: .25}, 55.08);
+  timeline.to(".rerun-rows .cue:last-child .record", {borderColor: "#f775bd", duration: .25}, 56.67);
+  timeline.to(".spreadsheet .cue:nth-child(2) .table-row", {
+    backgroundColor: "#edc1e4", duration: .3, ease: "power2.out"
+  }, 60.92);
+  timeline.to(".spreadsheet .cue:nth-child(2) .table-row span:nth-child(2)", {
+    color: "#8b165d", duration: .22, ease: "power2.out"
+  }, 62.40);
+  timeline.fromTo(".sign-flow .wire", {scaleX: .03}, {scaleX: 1, duration: .43, ease: "power2.out"}, 70.84);
+  timeline.fromTo(".send", {scale: .84, opacity: .47}, {
+    scale: 1, opacity: 1, duration: .31, ease: "back.out(1.45)"
+  }, 75.64);
+  timeline.to(".comment", {y: -8, duration: .29, ease: "power2.out"}, 75.92);
+
+  for (const token of find(".caption-word")) {
+    const group = token.closest(".caption");
+    const end = Number(group.dataset.start) + Number(group.dataset.duration);
+    timeline.set(token, {"--active": 1}, Number(token.dataset.on));
+    timeline.set(token, {"--active": 0}, Math.min(end, Number(token.dataset.off)));
+  }
+
+  window.__timelines = window.__timelines || {};
+  window.__timelines.main = timeline;
+})();
+</script></body></html>
