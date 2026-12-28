@@ -1,0 +1,26 @@
+[hyperframes] check: the report is saved to C:\Users\דניאל\Documents\ChatGPT\calude edit- trial 2\bibas-cut\.hyperframes\artifacts\checks\5d5957e9-a017-4619-a220-9e13e1323827.json when the check ends, unless a warning says it could not be saved
+[hyperframes] check: starting Chrome
+[hyperframes] check: loading the page
+[hyperframes] check: waiting for the page to be ready
+[hyperframes] check: checking samples
+[hyperframes] check: samples 3/10
+[hyperframes] check: samples 6/10
+[hyperframes] check: still checking samples (1 s in this step)
+[hyperframes] check: samples 9/10
+[hyperframes] check: samples 10/10
+[hyperframes] check: running the overlap pass
+[hyperframes] check: craft 150/599
+[hyperframes] check: still running the overlap pass (1 s in this step)
+[hyperframes] check: craft 300/599
+[hyperframes] check: craft 450/599
+[hyperframes] check: craft 599/599
+[hyperframes] check: overlap 6/23
+[hyperframes] check: overlap 12/23
+[hyperframes] check: overlap 18/23
+[hyperframes] check: overlap 23/23
+[hyperframes] check: checking samples
+[hyperframes] check: analyze 0/3
+[hyperframes] check: analyzing the samples
+[hyperframes] check: analyze 1/3
+[hyperframes] check: analyze 2/3
+[hyperframes] check: report saved to C:\Users\דניאל\Documents\ChatGPT\calude edit- trial 2\bibas-cut\.hyperframes\artifacts\checks\5d5957e9-a017-4619-a220-9e13e1323827.json

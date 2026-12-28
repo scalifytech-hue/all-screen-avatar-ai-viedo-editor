@@ -1,0 +1,428 @@
+[
+  {
+    "id": "benchmark",
+    "start": 0,
+    "end": 12.57,
+    "beats": [
+      {
+        "start": 0,
+        "end": 3.64,
+        "cueTime": 0,
+        "source": "LeadZilla README figures",
+        "change": "Show matching benchmark lanes and a cost per run",
+        "transition": "open on artifact",
+        "sound": "subtle click or whoosh"
+      },
+      {
+        "start": 3.64,
+        "end": 6.16,
+        "cueTime": 3.64,
+        "source": "Original diagram",
+        "change": "Send matched paper samples across both lanes",
+        "transition": "persistent surface, local reveal",
+        "sound": null
+      },
+      {
+        "start": 6.16,
+        "end": 9.06,
+        "cueTime": 6.16,
+        "source": "LeadZilla README figures",
+        "change": "Reveal Leadzilla and both totals in place",
+        "transition": "persistent surface, local reveal",
+        "sound": null
+      },
+      {
+        "start": 9.06,
+        "end": 10.5,
+        "cueTime": 9.06,
+        "source": "Derived from $1.50 ÷ $0.0078",
+        "change": "Isolate the near-200× quotient; settle and hold",
+        "transition": "persistent surface, local reveal",
+        "sound": "subtle click or whoosh"
+      },
+      {
+        "start": 10.5,
+        "end": 12.57,
+        "cueTime": 10.5,
+        "source": "LeadZilla README figures",
+        "change": "Resolve the benchmark to the Leadzilla name and open-source badge",
+        "transition": "persistent surface, local reveal",
+        "sound": null
+      }
+    ]
+  },
+  {
+    "id": "engine",
+    "start": 12.57,
+    "end": 15.39,
+    "beats": [
+      {
+        "start": 12.57,
+        "end": 14.28,
+        "cueTime": 12.57,
+        "source": "Original diagram",
+        "change": "Show full pages upstream and Jev at the far end",
+        "transition": "aligned direct cut",
+        "sound": "subtle click or whoosh"
+      },
+      {
+        "start": 14.28,
+        "end": 15.39,
+        "cueTime": 14.28,
+        "source": "Original diagram",
+        "change": "Send compact decisions to the output",
+        "transition": "persistent surface, local reveal",
+        "sound": null
+      }
+    ]
+  },
+  {
+    "id": "run",
+    "start": 15.39,
+    "end": 26.84,
+    "beats": [
+      {
+        "start": 15.39,
+        "end": 17.44,
+        "cueTime": 15.39,
+        "source": "Illustrative UI",
+        "change": "Open a clean input surface with its destination grid visible",
+        "transition": "aligned direct cut",
+        "sound": "subtle click or whoosh"
+      },
+      {
+        "start": 17.44,
+        "end": 19.15,
+        "cueTime": 17.44,
+        "source": "Illustrative UI",
+        "change": "Set niche, then fill Vancouver on the city cue",
+        "transition": "persistent surface, local reveal",
+        "sound": null
+      },
+      {
+        "start": 19.15,
+        "end": 21.02,
+        "cueTime": 19.15,
+        "source": "Illustrative UI",
+        "change": "Advance the demo clock and scan grid",
+        "transition": "persistent surface, local reveal",
+        "sound": null
+      },
+      {
+        "start": 21.02,
+        "end": 22.36,
+        "cueTime": 21.02,
+        "source": "Narrated example",
+        "change": "Populate the same grid and land the 15-lead count",
+        "transition": "persistent surface, local reveal",
+        "sound": "subtle click or whoosh"
+      },
+      {
+        "start": 22.36,
+        "end": 24.59,
+        "cueTime": 22.36,
+        "source": "Narrated example",
+        "change": "Land the fractional cost inside the same search surface",
+        "transition": "persistent surface, local reveal",
+        "sound": null
+      },
+      {
+        "start": 24.59,
+        "end": 26.84,
+        "cueTime": 24.59,
+        "source": "Illustrative sample record",
+        "change": "Open one completed lead and reveal contact fields in place",
+        "transition": "persistent surface, local reveal",
+        "sound": null
+      }
+    ]
+  },
+  {
+    "id": "ranking",
+    "start": 26.84,
+    "end": 30.69,
+    "beats": [
+      {
+        "start": 26.84,
+        "end": 29.16,
+        "cueTime": 26.84,
+        "source": "Illustrative sample records",
+        "change": "Compare two records on one aligned ranking surface",
+        "transition": "aligned direct cut",
+        "sound": "subtle click or whoosh"
+      },
+      {
+        "start": 29.16,
+        "end": 30.69,
+        "cueTime": 29.16,
+        "source": "Illustrative sample records",
+        "change": "Isolate the top match and reveal its reason",
+        "transition": "persistent surface, local reveal",
+        "sound": null
+      }
+    ]
+  },
+  {
+    "id": "pricing",
+    "start": 30.69,
+    "end": 37.15,
+    "beats": [
+      {
+        "start": 30.69,
+        "end": 33.62,
+        "cueTime": 30.69,
+        "source": "Claude pricing page capture",
+        "change": "Establish the actual Sonnet pricing table and the reading direction",
+        "transition": "aligned direct cut",
+        "sound": "subtle click or whoosh"
+      },
+      {
+        "start": 33.62,
+        "end": 35.57,
+        "cueTime": 33.62,
+        "source": "Claude pricing page capture",
+        "change": "Frame the input-rate row and show the full document as a cost driver",
+        "transition": "persistent surface, local reveal",
+        "sound": null
+      },
+      {
+        "start": 35.57,
+        "end": 37.15,
+        "cueTime": 35.57,
+        "source": "Claude pricing page capture",
+        "change": "Promote the documented $2/MTok input rate and hold",
+        "transition": "persistent surface, local reveal",
+        "sound": "subtle click or whoosh"
+      }
+    ]
+  },
+  {
+    "id": "extract",
+    "start": 37.15,
+    "end": 44.32,
+    "beats": [
+      {
+        "start": 37.15,
+        "end": 39.18,
+        "cueTime": 37.15,
+        "source": "Original diagram",
+        "change": "Keep document and model endpoints aligned while a parser replaces full-page transfer",
+        "transition": "aligned direct cut",
+        "sound": "subtle click or whoosh"
+      },
+      {
+        "start": 39.18,
+        "end": 42.28,
+        "cueTime": 39.18,
+        "source": "Original diagram",
+        "change": "Send selected fields to the small model as evidence for short questions",
+        "transition": "persistent surface, local reveal",
+        "sound": null
+      },
+      {
+        "start": 42.28,
+        "end": 44.32,
+        "cueTime": 42.28,
+        "source": "Illustrative sample record",
+        "change": "Resolve the sample brokerage decision in place",
+        "transition": "persistent surface, local reveal",
+        "sound": "subtle click or whoosh"
+      }
+    ]
+  },
+  {
+    "id": "repositories",
+    "start": 44.32,
+    "end": 50.24,
+    "beats": [
+      {
+        "start": 44.32,
+        "end": 47.44,
+        "cueTime": 44.32,
+        "source": "Leadzilla README and GitHub repositories",
+        "change": "Introduce the three named projects as a shared open-source stack",
+        "transition": "aligned direct cut",
+        "sound": "subtle click or whoosh"
+      },
+      {
+        "start": 47.44,
+        "end": 49.03,
+        "cueTime": 47.44,
+        "source": "GitHub capture",
+        "change": "Bring the real Scrapling repository page forward",
+        "transition": "persistent surface, local reveal",
+        "sound": null
+      },
+      {
+        "start": 49.03,
+        "end": 50.24,
+        "cueTime": 49.03,
+        "source": "Narrated threshold and GitHub capture",
+        "change": "Promote aggregated stars and preserve the attribution to all three",
+        "transition": "persistent surface, local reveal",
+        "sound": "subtle click or whoosh"
+      }
+    ]
+  },
+  {
+    "id": "rerun",
+    "start": 50.24,
+    "end": 58.39,
+    "beats": [
+      {
+        "start": 50.24,
+        "end": 52.44,
+        "cueTime": 50.24,
+        "source": "Illustrative inputs",
+        "change": "Lock the search dashboard while changing niche",
+        "transition": "aligned direct cut",
+        "sound": "subtle click or whoosh"
+      },
+      {
+        "start": 52.44,
+        "end": 54.28,
+        "cueTime": 52.44,
+        "source": "Illustrative inputs",
+        "change": "Switch the city and activate the next run",
+        "transition": "persistent surface, local reveal",
+        "sound": null
+      },
+      {
+        "start": 54.28,
+        "end": 56.53,
+        "cueTime": 54.28,
+        "source": "Illustrative results",
+        "change": "Advance to tomorrow and mute the already-seen row",
+        "transition": "persistent surface, local reveal",
+        "sound": null
+      },
+      {
+        "start": 56.53,
+        "end": 58.39,
+        "cueTime": 56.53,
+        "source": "Illustrative results",
+        "change": "Append a new record and mark it as new",
+        "transition": "persistent surface, local reveal",
+        "sound": null
+      }
+    ]
+  },
+  {
+    "id": "export",
+    "start": 58.39,
+    "end": 64.56,
+    "beats": [
+      {
+        "start": 58.39,
+        "end": 60.92,
+        "cueTime": 58.39,
+        "source": "Illustrative records",
+        "change": "Populate one spreadsheet and leave it on screen",
+        "transition": "aligned direct cut",
+        "sound": "subtle click or whoosh"
+      },
+      {
+        "start": 60.92,
+        "end": 62,
+        "cueTime": 60.92,
+        "source": "Illustrative output",
+        "change": "Mark the spreadsheet destination and emphasize the ready rows",
+        "transition": "persistent surface, local reveal",
+        "sound": null
+      },
+      {
+        "start": 62,
+        "end": 64.56,
+        "cueTime": 62,
+        "source": "Illustrative output",
+        "change": "Route the selected row to email and expose the profile cell",
+        "transition": "persistent surface, local reveal",
+        "sound": null
+      }
+    ]
+  },
+  {
+    "id": "install",
+    "start": 64.56,
+    "end": 68.51,
+    "beats": [
+      {
+        "start": 64.56,
+        "end": 66.14,
+        "cueTime": 64.56,
+        "source": "Illustrative terminal",
+        "change": "Establish terminal and introduce free code as the condition",
+        "transition": "aligned direct cut",
+        "sound": "subtle click or whoosh"
+      },
+      {
+        "start": 66.14,
+        "end": 68.51,
+        "cueTime": 66.14,
+        "source": "Illustrative terminal",
+        "change": "Type the request on the Claude cue then show the next action",
+        "transition": "persistent surface, local reveal",
+        "sound": null
+      }
+    ]
+  },
+  {
+    "id": "signoff",
+    "start": 68.51,
+    "end": 74.67,
+    "beats": [
+      {
+        "start": 68.51,
+        "end": 71.51,
+        "cueTime": 68.51,
+        "source": "Original graphic",
+        "change": "Introduce the AI-avatar context with a quiet diagram",
+        "transition": "aligned direct cut",
+        "sound": "subtle click or whoosh"
+      },
+      {
+        "start": 71.51,
+        "end": 74.67,
+        "cueTime": 71.51,
+        "source": "Original diagram",
+        "change": "Branch the AI node to agents and workshops",
+        "transition": "persistent surface, local reveal",
+        "sound": null
+      }
+    ]
+  },
+  {
+    "id": "close",
+    "start": 74.67,
+    "end": 78.2,
+    "beats": [
+      {
+        "start": 74.67,
+        "end": 75.24,
+        "cueTime": 74.67,
+        "source": "Original graphic",
+        "change": "Reuse the opening input-and-output visual relationship",
+        "transition": "aligned direct cut",
+        "sound": "subtle click or whoosh"
+      },
+      {
+        "start": 75.24,
+        "end": 76.44,
+        "cueTime": 75.24,
+        "source": "Spoken CTA",
+        "change": "Type the single keyword",
+        "transition": "persistent surface, local reveal",
+        "sound": null
+      },
+      {
+        "start": 76.44,
+        "end": 78.2,
+        "cueTime": 76.44,
+        "source": "Spoken CTA",
+        "change": "Land the article response and retain it through the end",
+        "transition": "persistent surface, local reveal",
+        "sound": "subtle click or whoosh"
+      }
+    ]
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "theme": "dark",
+  "colors": {
+    "background": "#070D2B",
+    "surface": "#101C49",
+    "text": "#FFFFFF",
+    "mutedText": "#BFCBF0",
+    "accent": "#37DCFF",
+    "secondaryAccent": "#9D63FF",
+    "emphasisAccent": "#F05BE8",
+    "captionBackground": "#09112E",
+    "captionText": "#FFFFFF",
+    "captionHighlightText": "#76E8FF"
+  },
+  "fonts": {
+    "headline": "Heebo",
+    "body": "Heebo",
+    "caption": "Heebo",
+    "files": ["assets/Heebo.ttf"]
+  }
+}
