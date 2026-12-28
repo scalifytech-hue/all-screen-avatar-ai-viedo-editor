@@ -1,5 +1,6 @@
 
-<img width="348" height="676" alt="image" src="https://github.com/user-attachments/assets/279a2c60-028b-47ab-b817-eb8f57d87e8b" />
+<img width="335" height="670" alt="image" src="https://github.com/user-attachments/assets/5d25b69e-f3cb-485d-ac06-901e1c2db8ae" />
+
 
 
 # Talking-Head Video Editing Workspace
